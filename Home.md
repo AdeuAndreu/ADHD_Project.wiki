@@ -1,5 +1,6 @@
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png" alt="Drawing" style="width: 5px;"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png" alt="Drawing" width="200" height="200" />
 ![Imagen de prueba]()
+
 
 # 1.Introduction
 
