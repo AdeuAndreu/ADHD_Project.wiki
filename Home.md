@@ -1,4 +1,4 @@
-![Imagen de prueba](https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png =100x20)
+![Imagen de prueba](https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png)
 
 # 1.Introduction
 
