@@ -20,7 +20,8 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 * Explicar tipos de clustering que se han hecho
 * Efecto normalización
 * Explicar mayority
-* Figuras: Dendrograma/ PCA
+* Figuras: Dendrograma/ PCA/PCA eigenstates 
+
 
 # 5.Visualizacion con el clustering
 Poner las gráficas con el mayority: Grafica 2d, grafos...
