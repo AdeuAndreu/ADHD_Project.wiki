@@ -1,4 +1,4 @@
-![Imagen de prueba](https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/figure_1.pdf)
+![Imagen de prueba](https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/figure_1.eps)
 
 # 1.Introduction
 
