@@ -4,7 +4,7 @@
 * Methods: el casco, preprocess data(tranformada fourier,bandas,bandpower ratio)
 * Source of the data: Starlab, proyecto Europeo
 
-2. Outline
+2.Outline
 
 3.Visualizacion general
 
