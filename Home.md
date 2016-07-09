@@ -1,3 +1,5 @@
+![Imagen de prueba](https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/figure_1.pdf)
+
 # 1.Introduction
 
 * Explain ADHD 
