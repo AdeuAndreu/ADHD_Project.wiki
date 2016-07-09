@@ -22,3 +22,5 @@ Poner las gráficas con el mayority: Grafica 2d, grafos...
 
 6.Supervised learning:
 Superficie 2d con los dos PCA 
+
+***
