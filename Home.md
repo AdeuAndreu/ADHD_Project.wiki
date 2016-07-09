@@ -1,4 +1,4 @@
-1.Introduction
+# 1.Introduction
 
 * Explain ADHD 
 * Methods: el casco, preprocess data(tranformada fourier,bandas,bandpower ratio)
