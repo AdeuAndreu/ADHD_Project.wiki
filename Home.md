@@ -1,4 +1,4 @@
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png" alt="Drawing" width="800" height="800" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png" alt="Drawing" width="200" height="200" />
 
 
 
