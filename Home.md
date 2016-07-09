@@ -9,18 +9,16 @@
 3.Visualizacion general:
 Verde: 0 seguramente sano 
 Rojo: 1 seguramente enfermo
+Nombrar lo de las epochs
 MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pairplot Correlaciones c4 para A,B y C / Matriz correlaciones
 
 4.Clustering
 * Explicar tipos de clustering que se han hecho
 * Efecto normalización
-
+* Explicar mayority
 * Figuras: Dendrograma/ PCA
-
-
-
-
-
 5.Visualizacion con el clustering
+Poner las gráficas con el mayority: Grafica 2d, grafos...
 
-6.Supervised learning
+6.Supervised learning:
+Superficie 2d con los dos PCA 
