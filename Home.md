@@ -21,16 +21,18 @@ Pair plot for Experiment A - Electrode C4
 * Explicar mayority
 * Figuras: Dendrograma/ PCA/PCA eigenstates 
 
-# 4.1. Kmeans clustering
+# 4.1. K-means clustering
 
-The K-means Clustering is the simplest, as well as the most widespread method for clustering. Essentially, the algorithm clusters data by trying to separate samples in groups of equal variance. The resulting clusters tend to be convex and spherical, which is not necessarily true. In addition, and  as it occurs with many clustering methods, the number of clusters has to be prescribed beforehand. Since we are interested in classifying the data in two clusters (ADHD/no-ADHD patients), in principle this is not a problem, but it is important to measure the performance of the clustering. This is where the Silhouette Coefficient comes into play.
+The K-means Clustering is the simplest, as well as the most widespread method for clustering. Essentially, the algorithm clusters data by trying to separate samples in groups of equal variance. The resulting clusters tend to be convex and spherical, which is not necessarily true. In addition, and  as it occurs with many clustering methods, the number of clusters has to be prescribed beforehand. Since we are interested in classifying the data in two clusters (ADHD/no-ADHD patients), this is not a problem, but it is important to measure the performance of the clustering. This is where the Silhouette Coefficient comes into play.
 
 The Silhouette Coefficient is calculated using the mean intra-cluster distance and the mean nearest-cluster distance. Any distance metric can be employed, and the Euclidean distance is chosen. The score is bounded between -1 (bad performance) and +1 (good performance). For Experiment A, the highest value of the Silhouette Coefficient is 0.27 and corresponds to two clusters, and then it decreases monotonically as the number of clusters increase. The same tendency is observed for experiments B and C, whose values are 0.23 and 0.22, respectively.
 
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_kmeans++.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_kmeans++.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_kmeans++.png" alt="Drawing" width="200" height="200" />
 
-The score is higher when clusters are dense and well-separated, which relates to a standard concept of a cluster. 
+In principle, the score is higher when clusters are dense and well-separated, which relates to a standard concept of a cluster. The top figures represent the results from the K-means clustering for the three experiments in the space of the two main PCA components. For Experiment A, the data is sparse, but well-separated, while in the other two cases (B and C), it is the opposite. This explains the fact that the values of the Silhouette Coefficients are not that high, despite the algorithm is capable of separating both sets quite efficiently.
+
+In any case it can be stated that the data is dense and well-separated, but the algorithm 
 
 
 
