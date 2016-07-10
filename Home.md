@@ -58,7 +58,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 # 5. Vislualization
 ## 5.1 Graph Correlations
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/ width="400" height="400" >
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/ >
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" />
 
