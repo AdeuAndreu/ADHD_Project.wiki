@@ -1,7 +1,3 @@
-
-
-
-
 # 1.Introduction
 
 * Explain ADHD 
@@ -17,7 +13,7 @@ Nombrar lo de las epochs
 MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pairplot Correlaciones c4 para A,B y C / Matriz correlaciones
 ## 3.x Correlation matrix
 Pair plot for Experiment A - Electrode C4
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_A/C4_exp_A.png" alt="Drawing" width="400" height="400" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_A/C4_exp_A.png" alt="Drawing" />
 
 # 4.Clustering
 * Explicar tipos de clustering que se han hecho
@@ -62,7 +58,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 # 5. Vislualization
 ## 5.1 Graph Correlations
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/ width="400" height="400" >
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" />
 
