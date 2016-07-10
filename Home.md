@@ -1,4 +1,4 @@
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/C4expA.png" alt="Drawing" width="200" height="200" />
+
 
 
 
@@ -15,6 +15,9 @@ Verde: 0 seguramente sano
 Rojo: 1 seguramente enfermo
 Nombrar lo de las epochs
 MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pairplot Correlaciones c4 para A,B y C / Matriz correlaciones
+## 3.x Correlation matrix
+Pair plot for Experiment A - Electrode C4
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_A/C4_exp_A.png" alt="Drawing" width="400" height="400" />
 
 # 4.Clustering
 * Explicar tipos de clustering que se han hecho
