@@ -29,12 +29,13 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 
 Besides being an interesting clustering technique, hierarchical clustering might be potentially really useful for the purpose of diagnosis. In hierarchical clustering, algorithms build nested clusters by merging or splitting them successively. This hierarchy of clusters is represented with a tree diagram called dendrogram. In fact, this is an appropriate method of clustering because of its interpretability and, in our scenario, it can be observed how patients are grouped.
 
-Nevertheless, there is a wide variety of options for the hierarchical clustering. For instance, the linkage criterion determines the distance between sets of observations as a function of the pairwise distances between observations. Since not much is known about the patients, the hierarchical clustering is performed with the Ward criterion, which is considered to be the "default" option. In the case the criterion for choosing the pair of clusters to merge at each step is based on the optimal value of an objective function. Again, many choices are possible here, and for the sake of comparison, the sum of squared differences is employed. In this sense, this option (Ward linkage criterion using the Euclidean distance) is similar to the k-means objective function but tackled with a hierarchical approach.
+Nevertheless, there is a wide variety of options for the hierarchical clustering. For instance, the linkage criterion determines the distance between sets of observations as a function of the pairwise distances between observations. Since not much is known about the patients, the hierarchical clustering is performed with the Ward criterion, which is considered to be the "default" option in the literature. In this case, the criterion for choosing the pair of clusters to merge at each step is based on the optimal value of an objective function. Again, many choices are possible here, and for the sake of comparison, the sum of squared differences is employed. In this sense, this option (Ward linkage criterion using the Euclidean distance) is similar to the k-means objective function but tackled with a hierarchical approach.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
+The upper figure represents the resulting dendrogram for Experiment A.
 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
