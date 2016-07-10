@@ -25,10 +25,7 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 
 # 4.2. Hierarchical Clustering
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="2000" height="400" />
-
-
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="2000" height="400" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_dendrogram.png" alt="Drawing" width="2000" height="400" />
