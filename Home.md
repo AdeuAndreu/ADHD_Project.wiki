@@ -37,7 +37,7 @@ The upper figure represents the resulting dendrogram for Experiment A. A common 
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
-
+For experiments B and C, the Cophenetic Correlation Coefficient is 0.45 and 0.41, for the same reasons explained in the previous paragraph. Furthermore, Experiment C is quite similar to Experiment A, which is not the exact case for Experiment B. The latter exhibits that the first cluster is formed around 35, while the other one approximately at 45, which merges with a not-so-well-connected branch (in cyan).
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
