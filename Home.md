@@ -27,6 +27,12 @@ Pair plot for Experiment A - Electrode C4
 
 # 4.1. Kmeans clustering
 
+# 4.1. Kmeans clustering
+
+The K-means Clustering is the simplest, as well as the most widespread method for clustering. Essentially, the algorithm clusters data by trying to separate samples in groups of equal variance. In principle, the resulting clusters tend to be convex and spherical, which is not necessarily true. In addition, and  as it occurs with many clustering methods, the number of clusters has to be prescribed beforehand. Since we are interested in classifying the data in two clusters (ADHD/no-ADHD patients), in principle this is not a problem, but it is important to measure the performance of the clustering. This is where the Silhouette Coefficient comes into play.
+
+The Silhouette Coefficient is calculated using the mean intra-cluster distance and the mean nearest-cluster distance. The score is bounded between -1 (bad performance) and +1 (good performance). For Experiment A, the highest value of the Silhouette Coefficient is 0.27 and corresponds to two clusters, and then it decreases monotonically as the number of clusters increase. The same tendency is observed for experiments B and C, whose values are 0.23 and 0.22, respectively. 
+
 
 # 4.2. Hierarchical Clustering
 
