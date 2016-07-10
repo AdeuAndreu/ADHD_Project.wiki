@@ -23,6 +23,11 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 * Figuras: Dendrograma/ PCA/PCA eigenstates 
 
 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png
+" alt="Drawing" width="200" height="200" />
+
+
+
 # 5.Visualizacion con el clustering
 Poner las gráficas con el mayority: Grafica 2d, grafos...
 
