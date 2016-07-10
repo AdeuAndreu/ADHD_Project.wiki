@@ -33,9 +33,11 @@ Nevertheless, there is a wide variety of options for the hierarchical clustering
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
-The upper figure represents the resulting dendrogram for Experiment A. A common practice for this clustering method is checking the Cophenetic Correlation Coefficient. This compares the actual pairwise distances of all the samples to those implied by the hierarchical clustering. The closer the value is to 1, the better the clustering preserves the original distances. This is not our case, because it has a value of 0.54. This is only normal considering the nature of our data, as well as its sparsity and fluctuations. At first glimpse, it is clear that the hierarchical clustering does a good job classifying the data and is able to separate the patients in two clusters.
+The upper figure represents the resulting dendrogram for Experiment A. A common practice for this clustering method is checking the Cophenetic Correlation Coefficient. This compares the actual pairwise distances of all the samples to those implied by the hierarchical clustering. The closer the value is to 1, the better the clustering preserves the original distances. This is not our case, because it has a value of 0.54. This is only normal considering the nature of our data, as well as its sparsity and fluctuations. At first glimpse, it is clear that the hierarchical clustering does a good job classifying the data and is able to separate the patients in two clusters. Note that the distance necessary for these two classes to be formed is around 25 and it is not until approximately 50 that they would merge.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
+
+
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
