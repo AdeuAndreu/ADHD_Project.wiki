@@ -22,13 +22,27 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 * Explicar mayority
 * Figuras: Dendrograma/ PCA/PCA eigenstates 
 
+
+# 4.2. Hierarchical Clustering
+
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="1500" height="400" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_dendrogram.png" alt="Drawing" width="2000" height="400" />
 
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_dendrogram.png" alt="Drawing" width="1750" height="400" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_dendrogram.png" alt="Drawing" width="2000" height="400" />
+
+# 4.3. Spectral Clustering
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_eigenvalues.png" alt="Drawing" width="2000" height="400" />
+
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_eigenvalues.png" alt="Drawing" width="2000" height="400" />
+
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_eigenvalues.png" alt="Drawing" width="2000" height="400" />
+
 
 # 5.Visualizacion con el clustering
 Poner las gráficas con el mayority: Grafica 2d, grafos...
