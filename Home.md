@@ -25,7 +25,7 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="200" height="200" />
 
-
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_dendrogram.png" alt="Drawing" width="800" height="400" />
 
 # 5.Visualizacion con el clustering
 Poner las gráficas con el mayority: Grafica 2d, grafos...
