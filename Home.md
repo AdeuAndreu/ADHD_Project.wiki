@@ -62,18 +62,18 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 # 5. Vislualization
 ## 5.1 Graph Correlations
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing" width="2000" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing" width="2000" height="2000" />
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" width="2000" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" width="2000" height="2000" />
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expC.png" alt="Drawing" width="2000" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expC.png" alt="Drawing" width="2000" height="2000" />
 
 ## 5.2 Absolute differences per electrode and band
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" width="2000" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" width="2000" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" width="2000" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 Poner las gráficas con el mayority: Grafica 2d, grafos...
 
 # 6.Supervised learning:
