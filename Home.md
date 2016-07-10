@@ -34,7 +34,7 @@ MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pa
 
 # 4.3. Spectral Clustering
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_eigenvalues.png" alt="Drawing" width="250" height="250" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_eigenvalues.png" alt="Drawing" width="250" height="250" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_eigenvalues.png" alt="Drawing" width="250" height="250" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_eigenvalues.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_eigenvalues.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_eigenvalues.png" alt="Drawing" width="200" height="200" />
 
 
 # 5.Visualizacion con el clustering
