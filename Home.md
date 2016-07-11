@@ -55,7 +55,7 @@ Experiment C and electrode C4
 
 In principle, the main objective of the present work is the classification of the patients in two categories: children with and without ADHD. Since no prior information about the patients is known, from the Data Science point of view, this is a problem of Unsupervised Learning. Such method contains all kinds of techniques that try to summarize and give insight into the main features of the data. Among them, the most famous is the cluster analysis. The core idea behind clustering is the partition of data into groups under some kind of similarity criteria when no predefined categories/classes are available.
 
-There is a wide variety of clustering methods and each one of them possesses pros and cons depending on the nature of the data. In the present section, five different clustering techniques are reviewed briefly and applied to classify the data:
+There is a wide variety of clustering methods and each one of them possesses pros and cons depending on the nature of the data. In the present section, five different clustering techniques are reviewed briefly and applied in an effort to classify the patients:
 
 - K-means Clustering.
 - Hierarchical Clustering.
@@ -63,9 +63,7 @@ There is a wide variety of clustering methods and each one of them possesses pro
 - Self-organizing Map.
 - Gaussian Mixture Models.
 
-
-
-
+Besides clustering the data, it is also crucial to do a proper representation. For instance, in our case, the number of features is 64, so it is impossible to make a plot of the full feature space. For this reason a dimensionality reduction technique is necessary and the Principal Component Analysis (PCA) is the choice. This a statistical procedure that decomposes a multivariate set of data in a set of successive orthogonal components that explain a maximum amount of the variance. In a nutshell, plots in a two-dimensional PCA-space suffice to visualize the patients and the results of the clustering. 
 
 ## 4.1. K-means Clustering
 
