@@ -147,7 +147,7 @@ In our case, we performed a grid search that showed the "tied" gaussian to perfo
 
 ### NoteBook
 All the details of this procedure can be found in the following notebook:
-<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/uLearning_GaussianMixtureModels.ipynb">Self Organising Maps</a>
+<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/uLearning_GaussianMixtureModels.ipynb"> Gaussian Mixture Models Notebook</a>
 More references to this method can be found in <a href="https://books.google.es/books?id=lB7OBQAAQBAJ&pg=PA116&lpg=PA116&dq=gmm+y+fuzzy+kmeans&source=bl&ots=e87GLSECCY&sig=h_MwREROBQ3iTX21lyJxt496qaI&hl=es&sa=X&ved=0ahUKEwibi6qyo-vNAhXKtxQKHaRxBp8Q6AEIMDAC#v=onepage&q=gmm%20y%20fuzzy%20kmeans&f=false"> the book data mining for medical imaging </a>
 
 
