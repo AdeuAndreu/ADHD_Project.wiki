@@ -130,14 +130,14 @@ GMM is a model—based approach in which clustering takes place in the model spa
 The key parameter to achieve most appropriate clustering is the type of gaussian distribution that is used, which in SKLearn are of the following types:
 
 <img src="http://scikit-learn.org/stable/_images/plot_gmm_classifier_001.png"> alt="Drawing" width="300" height="300" /> 
- 
-In our case, we performed a grid search that showed the "tied" gaussian to perform best with our data.
+
 In our case, we performed a grid search that showed the "tied" gaussian to perform best with our data.
 
 ### Clustering results with GMM for A B C
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmAPatientsClustering.png" alt="Drawing" width="300" height="300" /> 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmCPatietsClustering.png" alt="Drawing" width="300" height="300" />
+
 
 
 
