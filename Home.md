@@ -98,7 +98,7 @@ In contrast with the previous types, spectral clustering takes advantage of the 
 
 In practice, a good heuristic procedure to infer the number of clusters is precisely counting the number of different from zero eigenvalues. This is for the ideal case, but note that in Experiment A, the largest eigenvalue is approximately 30, while the second one is around -6. The value of the third is -3, one order of magnitude less than the largest one, so all the remaining eigenvalues, including this one, are neglected for the clustering. As it can be observed from the other plots, this reasoning is analogous for experiments B and C, and the number of clusters is assumed to be 2: kids with and without ADHD.
 
-## 4.4 Self Organised Maps 
+## 4.4 Self Organising Maps 
 
 [Explanation]
 
@@ -108,11 +108,25 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 ### Clustering results for A B C
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somCPatientsClustering.png" alt="Drawing" width="300" height="300" />
 
+### NoteBook
+All the details of this procedure can be found in the following notebook:
+<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/UnsupervisedLearning/uLearning%20Self%20Organised%20Maps%20SOM.ipynb ">Self Organising Maps</a>
+
 ## 4.5 Gaussian Mixtures Models 
-
 [Explanation]
+ 
+remember this link AND :
+https://books.google.es/books?id=lB7OBQAAQBAJ&pg=PA116&lpg=PA116&dq=gmm+y+fuzzy+kmeans&source=bl&ots=e87GLSECCY&sig=h_MwREROBQ3iTX21lyJxt496qaI&hl=es&sa=X&ved=0ahUKEwibi6qyo-vNAhXKtxQKHaRxBp8Q6AEIMDAC#v=onepage&q=gmm%20y%20fuzzy%20kmeans&f=false
 
-[Clustering for A B C]
+### Clustering results for A B C
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmAPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmCPatietsClustering.png" alt="Drawing" width="300" height="300" />
+
+## 4.6 Metrics for evaluating clustering
+[Explain sillhouette]
+
+[Add graps for sillhouette as examples]
+
 
 ## 4.6 Summarising the results
 [Image clustering(experiment,method)]
