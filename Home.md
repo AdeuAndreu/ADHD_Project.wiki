@@ -102,12 +102,13 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 [Explanation]
 
-[Mappling Example]
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="1000" height="200" />
+### Example of SOM Mappling for different number of clusters
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="1000" height="300" />
 
-[Clustering for A B C]
+### Clustering results for A B C
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somCPatientsClustering.png" alt="Drawing" width="300" height="300" />
 
-## 4.5 Self Organised Maps 
+## 4.5 Gaussian Mixtures Models 
 
 [Explanation]
 
@@ -115,6 +116,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 ## 4.6 Summarising the results
 [Image clustering(experiment,method)]
+
 [Image boxplots)]
 
 
