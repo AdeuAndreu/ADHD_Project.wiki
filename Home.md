@@ -25,6 +25,18 @@ In order to achieve our goal the Starlab company has provided us with totally an
 Verde: 0 seguramente sano 
 Rojo: 1 seguramente enfermo
 Nombrar lo de las epochs
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure3_BandPowerAllSubjects.png"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure4MeanPower.png"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure5MeanBandPower2D.png"/>
+
+
+
+
+
+
+
+
 MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pairplot Correlaciones c4 para A,B y C / Matriz correlaciones
 ## 3.x Correlation matrix
 For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
