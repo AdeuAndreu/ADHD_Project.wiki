@@ -124,10 +124,8 @@ All the details of this procedure can be found in the following notebook:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/UnsupervisedLearning/uLearning%20Self%20Organised%20Maps%20SOM.ipynb ">Self Organising Maps</a>
 
 ## 4.5 Gaussian Mixtures Models 
-[Explanation]
- 
-remember this link AND :
-https://books.google.es/books?id=lB7OBQAAQBAJ&pg=PA116&lpg=PA116&dq=gmm+y+fuzzy+kmeans&source=bl&ots=e87GLSECCY&sig=h_MwREROBQ3iTX21lyJxt496qaI&hl=es&sa=X&ved=0ahUKEwibi6qyo-vNAhXKtxQKHaRxBp8Q6AEIMDAC#v=onepage&q=gmm%20y%20fuzzy%20kmeans&f=false
+
+GMM is a model—based approach in which clustering takesplace in the model space, which is representative of the observed patterns by the generative model for each class. The GMM models the data by its generative phenomenon. The metric used in GMM is not Euclidean distance but Mahaianobis distance, which scales the observations to unit variance and zero mean. This distance is the probabilistic distance between a sample observation and a given data point.
 
 ### Clustering results for A B C
 
