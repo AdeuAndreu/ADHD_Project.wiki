@@ -76,6 +76,8 @@ Poner las gráficas con el mayority: Grafica 2d, grafos...
 ## 5.1 Absolute differences per electrode and band
 An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
 
+Notice that Theta2+Alpha1 and Theta are the bands having the greates differences between patients' labels for every electrode and experiment. While differences are more significant in electrodes F2, Cz and C4 for the experiment A, for experimetn B there are no differences between electrodes and for experiment C the more significant differences are in electrodes C3 and C4.
+
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
