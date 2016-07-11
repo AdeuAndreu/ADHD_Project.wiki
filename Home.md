@@ -134,18 +134,20 @@ https://books.google.es/books?id=lB7OBQAAQBAJ&pg=PA116&lpg=PA116&dq=gmm+y+fuzzy+
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmAPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmCPatietsClustering.png" alt="Drawing" width="300" height="300" />
 
 ## 4.6 Metrics for evaluating clustering
+
+Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this.
+
 [Explain sillhouette]
 
 [Add graps for sillhouette as examples]
 
 
 ## 4.6 Summarising the results
-[Image clustering(experiment,method)]
 
-[Image boxplots)]
+<img src="https://github.com/AdeuAndreu/ADHD_Project/images/UnsupervisedLearning/barPlots_all_methods.png.png"/>
 
 
-# 5. Vislualization
+# 5. Visualization
 Poner las gráficas con el mayority: Grafica 2d, grafos...
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/FIgure6_MeanBandPowerTotal%26Clustering2D.png"/>
 
