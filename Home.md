@@ -98,6 +98,26 @@ In contrast with the previous types, spectral clustering takes advantage of the 
 
 In practice, a good heuristic procedure to infer the number of clusters is precisely counting the number of different from zero eigenvalues. This is for the ideal case, but note that in Experiment A, the largest eigenvalue is approximately 30, while the second one is around -6. The value of the third is -3, one order of magnitude less than the largest one, so all the remaining eigenvalues, including this one, are neglected for the clustering. As it can be observed from the other plots, this reasoning is analogous for experiments B and C, and the number of clusters is assumed to be 2: kids with and without ADHD.
 
+## 4.4 Self Organised Maps 
+
+[Explanation]
+
+[Mappling Example]
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="800" height="200" />
+
+[Clustering for A B C]
+
+## 4.5 Self Organised Maps 
+
+[Explanation]
+
+[Clustering for A B C]
+
+## 4.6 Summarising the results
+[Image clustering(experiment,method)]
+[Image boxplots)]
+
+
 # 5. Vislualization
 Poner las gráficas con el mayority: Grafica 2d, grafos...
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/FIgure6_MeanBandPowerTotal%26Clustering2D.png"/>
