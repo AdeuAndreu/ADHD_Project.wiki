@@ -60,14 +60,14 @@ There is a wide variety of clustering methods and each one of them possesses pro
 - K-means Clustering.
 - Hierarchical Clustering.
 - Spectral Clustering.
-- Self-organizing map.
+- Self-organizing Map.
 - Gaussian Mixture Models.
 
 
 
 
 
-## 4.1. K-means clustering
+## 4.1. K-means Clustering
 
 The K-means Clustering is the simplest, as well as the most widespread method for clustering. Essentially, the algorithm clusters data by trying to separate samples in groups of equal variance. The resulting clusters tend to be convex and spherical, which is not necessarily true. In addition, and  as it occurs with many clustering methods, the number of clusters has to be prescribed beforehand. Since we are interested in classifying the data in two clusters (ADHD/no-ADHD patients), this is not a problem, but it is important to measure the performance of the clustering. This is where the Silhouette Coefficient comes into play.
 
