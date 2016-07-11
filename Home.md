@@ -100,7 +100,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 # 5. Vislualization
 Poner las gráficas con el mayority: Grafica 2d, grafos...
-
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/FIgure6_MeanBandPowerTotal%26Clustering2D.png"/>
 
 ## 5.1 Absolute differences per electrode and band
 An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
