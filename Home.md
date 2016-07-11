@@ -142,7 +142,9 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 [Add graps for sillhouette as examples]
 
 
-## 4.6 Summary
+## 4.6 Summary of Cluster Analysis
+
+After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means is by far the fastest and is for general-purpose usecase, while intrinsically tends to look for clusters of similar size, which is an important assumption here. 
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/barPlots_all_methods.png"/>
 
