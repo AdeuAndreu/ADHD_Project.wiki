@@ -52,6 +52,12 @@ Experiment C and electrode C4
 
 
 # 4.Clustering
+
+In principle, the main objective of the present work is the classification of the patients in two categories: children with and without ADHD. Since no prior information about the patients is known, from the Data Science point of view, this is a problem of unsupervised learning. Such method contains all kinds of techniques that try to summarize and give insight into the main features of the data. Among them, the most famous is the cluster analysis. The core idea behind clustering is the partition of data into groups under some kind of similarity criteria when no pre-defined categories/classes are available.
+
+
+
+
 * Explicar tipos de clustering que se han hecho
 * Efecto normalización
 * Explicar mayority
