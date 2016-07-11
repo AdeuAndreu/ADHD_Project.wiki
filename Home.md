@@ -116,8 +116,10 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 ### Clustering results for A B C
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAPatientsClustering.png" alt="Drawing" width="250" height="250" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBPatientsClustering.png" alt="Drawing" width="250" height="250" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somCPatientsClustering.png" alt="Drawing" width="250" height="250" />
-
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAPatientsClustering.png" alt="Drawing" width="220" height="220" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBPatientsClustering.png" alt="Drawing" width="220" height="220" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somCPatientsClustering.png" alt="Drawing" width="220" height="220" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somABarPlot.png" alt="Drawing" width="220" height="220" /> 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBBarPlot.png" alt="Drawing" width="220" height="220" /> 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBBarPlot.png" alt="Drawing" width="220" height="220" />
 
 ### NoteBook
 All the details of this procedure can be found in the following notebook:
