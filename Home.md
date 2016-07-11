@@ -63,7 +63,7 @@ There is a wide variety of clustering methods and each one of them possesses pro
 - Self-organizing Map.
 - Gaussian Mixture Models.
 
-Besides clustering the data, it is also crucial to do a proper representation. For instance, in our case, the number of features is 64, so it is impossible to make a plot of the full feature space. For this reason a dimensionality reduction technique is necessary and the Principal Component Analysis (PCA) is the choice. This a statistical procedure that decomposes a multivariate set of data in a set of successive orthogonal components that explain a maximum amount of the variance. In a nutshell, plots in a two-dimensional PCA-space suffice to visualize the patients and the results of the clustering. 
+Besides clustering the data, it is also crucial to do a proper representation. For instance, in our case, the number of features is 64, so it is impossible to make a plot of the full feature space. For this reason a dimensionality reduction technique is necessary and the Principal Component Analysis (PCA) is the choice. This a statistical procedure that decomposes a multivariate set of data in a set of successive orthogonal components that explain a maximum amount of the variance. In a nutshell, representations in a two-dimensional PCA-space suffice to visualize the patients and the results of the clustering, which are labelled with 0 or 1 in all the subsequent plots.
 
 ## 4.1. K-means Clustering
 
@@ -142,7 +142,7 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 [Add graps for sillhouette as examples]
 
 
-## 4.6 Summarising the results
+## 4.6 Summary
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/barPlots_all_methods.png"/>
 
