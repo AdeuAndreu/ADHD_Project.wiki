@@ -31,7 +31,7 @@ Nombrar lo de las epochs
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure3_BandPowerAllSubjects.png"/>
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure4MeanPower.png"/>
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure5MeanBandPower2D.png"/>
-
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure8_MeanPowerEphocsExpAll.png"/>
 
 
 
