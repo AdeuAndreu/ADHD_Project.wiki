@@ -71,22 +71,25 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 # 5. Vislualization
 Poner las gráficas con el mayority: Grafica 2d, grafos...
-## 5.1 Graph Correlations
-Using the labels given by the majority algorithm, the correlation behavier between sick and healthy patients have been studied. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/>
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" />
+## 5.1 Absolute differences per electrode and band
+An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expC.png" alt="Drawing" />
-
-## 5.2 Absolute differences per electrode and band
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 
+## 5.2 Graph Correlations
+The correlation behavier between sick and healthy patients have been studied separetly and then compared. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/>
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" />
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expC.png" alt="Drawing" />
 
 # 6.Supervised learning:
 Superficie 2d con los dos PCA comparando los distintos metodos
