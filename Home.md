@@ -68,10 +68,6 @@ The Silhouette Coefficient is calculated using the mean intra-cluster distance a
 
 In principle, the score is higher when clusters are dense and well-separated, which relates to a standard concept of a cluster. The top figures represent the results from the K-means clustering for the three experiments in the space of the two main PCA components. For Experiment A, the data is sparse, but well-separated, while in the other two cases (B and C), it is the opposite. This explains the fact that the values of the Silhouette Coefficients are not that high, despite the algorithm is capable of separating both sets quite efficiently.
 
-In any case it can be stated that the data is dense and well-separated, but the algorithm 
-
-
-
 ## 4.2. Hierarchical Clustering
 
 Besides being an interesting clustering technique, hierarchical clustering might be potentially really useful for the purpose of diagnosis. In hierarchical clustering, algorithms build nested clusters by merging or splitting them successively. This hierarchy of clusters is represented with a tree diagram called dendrogram. In fact, this is an appropriate method of clustering because of its interpretability and, in our scenario, it can be observed how patients are grouped.
