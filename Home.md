@@ -70,7 +70,10 @@ In contrast with the previous types, spectral clustering takes advantage of the 
 In practice, a good heuristic procedure to infer the number of clusters is precisely counting the number of different from zero eigenvalues. This is for the ideal case, but note that in Experiment A, the largest eigenvalue is approximately 30, while the second one is around -6. The value of the third is -3, one order of magnitude less than the largest one, so all the remaining eigenvalues, including this one, are neglected for the clustering. As it can be observed from the other plots, this reasoning is analogous for experiments B and C, and the number of clusters is assumed to be 2: kids with and without ADHD.
 
 # 5. Vislualization
+Poner las gráficas con el mayority: Grafica 2d, grafos...
 ## 5.1 Graph Correlations
+Using the labels given by the majority algorithm, the correlation behavier between sick and healthy patients have been studied. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
+
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/>
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" />
@@ -83,7 +86,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
-Poner las gráficas con el mayority: Grafica 2d, grafos...
+
 
 # 6.Supervised learning:
 Superficie 2d con los dos PCA comparando los distintos metodos
