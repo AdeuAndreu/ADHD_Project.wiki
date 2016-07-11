@@ -6,7 +6,7 @@
 
 # 2.Outline
 
-# 3.Visualizacion general:
+# 3. General Visualization
 Verde: 0 seguramente sano 
 Rojo: 1 seguramente enfermo
 Nombrar lo de las epochs
@@ -28,7 +28,7 @@ Experiment C and electrode C4
 * Explicar mayority
 * Figuras: Dendrograma/ PCA/PCA eigenstates 
 
-# 4.1. K-means clustering
+## 4.1. K-means clustering
 
 The K-means Clustering is the simplest, as well as the most widespread method for clustering. Essentially, the algorithm clusters data by trying to separate samples in groups of equal variance. The resulting clusters tend to be convex and spherical, which is not necessarily true. In addition, and  as it occurs with many clustering methods, the number of clusters has to be prescribed beforehand. Since we are interested in classifying the data in two clusters (ADHD/no-ADHD patients), this is not a problem, but it is important to measure the performance of the clustering. This is where the Silhouette Coefficient comes into play.
 
@@ -43,7 +43,7 @@ In any case it can be stated that the data is dense and well-separated, but the 
 
 
 
-# 4.2. Hierarchical Clustering
+## 4.2. Hierarchical Clustering
 
 Besides being an interesting clustering technique, hierarchical clustering might be potentially really useful for the purpose of diagnosis. In hierarchical clustering, algorithms build nested clusters by merging or splitting them successively. This hierarchy of clusters is represented with a tree diagram called dendrogram. In fact, this is an appropriate method of clustering because of its interpretability and, in our scenario, it can be observed how patients are grouped.
 
@@ -61,7 +61,7 @@ For experiments B and C, the Cophenetic Correlation Coefficient is 0.45 and 0.41
 
 Whatever the case, hierarchical clustering provides a good classification of all the patients in two separated categories.
 
-# 4.3. Spectral Clustering
+## 4.3. Spectral Clustering
 
 In contrast with the previous types, spectral clustering takes advantage of the idea of connectivity. As its name indicates, connectivity exploits the idea of how well connected are the sample points; in other words, how similar are they. For this reason, computing the similarity matrix (sometimes also called affinity matrix) is essential and represents the first step. This matrix contains the distances between one sample point and the other ones. Since the distance of one point and itself is zero, the elements of the diagonal of the affinity matrix are zero. In order to be consistent with the previous clusterings, the Euclidean distance is again considered. Afterwards, this matrix is eigen-decomposed via spectral methods and the clustering is performed to the resulting eigenvectors. All these technical operations are performed by the Scikit-Learn. However, as it occurs with many clustering methods, the number of clusters is an input that has to be prescribed.
 
