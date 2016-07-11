@@ -135,7 +135,7 @@ https://books.google.es/books?id=lB7OBQAAQBAJ&pg=PA116&lpg=PA116&dq=gmm+y+fuzzy+
 
 ## 4.6 Metrics for evaluating clustering
 
-Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this.
+Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this and talk about the Silhouette whenever is used.
 
 [Explain sillhouette]
 
@@ -144,7 +144,7 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 
 ## 4.6 Summarising the results
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/images/UnsupervisedLearning/barPlots_all_methods.png.png"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/images/UnsupervisedLearning/barPlots_all_methods.png"/>
 
 
 # 5. Visualization
