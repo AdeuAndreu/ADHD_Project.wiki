@@ -102,11 +102,14 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 [Explanation]
 
-### Example of SOM Mappling for different number of clusters
+#### Example of SOM Mappling for different number of clusters
+
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="1000" height="300" />
 
 ### Clustering results for A B C
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBPatientsClustering.png" alt="Drawing" width="300" height="300" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somCPatientsClustering.png" alt="Drawing" width="300" height="300" />
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAPatientsClustering.png" alt="Drawing" width="250" height="250" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somBPatientsClustering.png" alt="Drawing" width="250" height="250" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somCPatientsClustering.png" alt="Drawing" width="250" height="250" />
+
 
 ### NoteBook
 All the details of this procedure can be found in the following notebook:
