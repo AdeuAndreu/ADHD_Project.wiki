@@ -135,12 +135,13 @@ In our case, we performed a grid search that showed the "tied" gaussian to perfo
 
 ### Clustering results with GMM for A B C
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmAPatientsClustering.png" alt="Drawing" width="200" height="200" /> 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBPatientsClustering.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmCPatietsClustering.png" alt="Drawing" width="200" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmAPatientsClustering.png" alt="Drawing" width="220" height="220" /> 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBPatientsClustering.png" alt="Drawing" width="220" height="220" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmCPatietsClustering.png" alt="Drawing" width="220" height="220" />
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmABarPlot.png" alt="Drawing" width="300" height="300" /> 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBBarPlot.png" alt="Drawing" width="300" height="300" /> 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBBarPlot.png" alt="Drawing" width="300" height="300" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmABarPlot.png" alt="Drawing" width="220" height="220" /> 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBBarPlot.png" alt="Drawing" width="220" height="220" /> 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBBarPlot.png" alt="Drawing" width="220" height="220" />
+
 
 
 
