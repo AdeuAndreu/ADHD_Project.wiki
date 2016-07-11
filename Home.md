@@ -53,15 +53,19 @@ Experiment C and electrode C4
 
 # 4.Clustering
 
-In principle, the main objective of the present work is the classification of the patients in two categories: children with and without ADHD. Since no prior information about the patients is known, from the Data Science point of view, this is a problem of unsupervised learning. Such method contains all kinds of techniques that try to summarize and give insight into the main features of the data. Among them, the most famous is the cluster analysis. The core idea behind clustering is the partition of data into groups under some kind of similarity criteria when no pre-defined categories/classes are available.
+In principle, the main objective of the present work is the classification of the patients in two categories: children with and without ADHD. Since no prior information about the patients is known, from the Data Science point of view, this is a problem of Unsupervised Learning. Such method contains all kinds of techniques that try to summarize and give insight into the main features of the data. Among them, the most famous is the cluster analysis. The core idea behind clustering is the partition of data into groups under some kind of similarity criteria when no predefined categories/classes are available.
+
+There is a wide variety of clustering methods and each one of them possesses pros and cons depending on the nature of the data. In the present section, five different clustering techniques are reviewed briefly and applied to classify the data:
+
+- K-means Clustering.
+- Hierarchical Clustering.
+- Spectral Clustering.
+- Self-organizing map.
+- Gaussian Mixture Models.
 
 
 
 
-* Explicar tipos de clustering que se han hecho
-* Efecto normalización
-* Explicar mayority
-* Figuras: Dendrograma/ PCA/PCA eigenstates 
 
 ## 4.1. K-means clustering
 
