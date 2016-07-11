@@ -144,7 +144,7 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 
 ## 4.6 Summarising the results
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/images/UnsupervisedLearning/barPlots_all_methods.png"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/barPlots_all_methods.png"/>
 
 
 # 5. Visualization
