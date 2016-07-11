@@ -142,11 +142,11 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 
 ## 4.6 Summary of Cluster Analysis
 
-After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. In another direction, 
-
+After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. According to the bibliography, Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. Actually, this can be observed in the following figure.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/barPlots_all_methods.png"/>
 
+This figure exhibits for each clustering the sum of labels 0 and 1 for the different experiments. In other words, a simple way to observe the ratios between children diagnosed with ADHD and without it. In another direction, the hierarchy-based clustering, as well as the SOM, do not have such constraints and classify the data in clusters of difference size.
 
 # 5. Visualization
 Poner las gráficas con el mayority: Grafica 2d, grafos...
