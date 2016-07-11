@@ -103,7 +103,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 [Explanation]
 
 [Mappling Example]
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="800" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="1000" height="200" />
 
 [Clustering for A B C]
 
