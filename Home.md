@@ -12,8 +12,14 @@ Rojo: 1 seguramente enfermo
 Nombrar lo de las epochs
 MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pairplot Correlaciones c4 para A,B y C / Matriz correlaciones
 ## 3.x Correlation matrix
-For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. The following figure shows the pair plot for Experiment A - Electrode C4
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_A/C4_exp_A.png" alt="Drawing"/>
+For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
+
+Experiment A and electrode C4
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_B/C4_exp_B.png" alt="Drawing"/>
+Experiment B and electrode C4
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_B/C4_exp_B.png" alt="Drawing"/>
+Experiment C and electrode C4
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_C/C4_exp_C.png" alt="Drawing"/>
 
 
 # 4.Clustering
