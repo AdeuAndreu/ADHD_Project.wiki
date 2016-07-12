@@ -180,11 +180,22 @@ Later on, in the last stages of this capstone project, more information has been
 
 
 # 4. After clustering Visualization
-
+Once the clustering is done, it's interesting to visualize differences between sick and healthy labeled patients using several indicators that are explied bellow. In this secction, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
 
 ## 4.1 Difference per electrode and band
-### 4.1.1 The relative percentage
-In this section, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
+### 4.1.2 Absolute differences per electrode and band
+An interesting fact that can be visualized is which differences between features values for healthy and sick patients are more significant. Thus have been measure computing the mean absolute difference between values of each patient's set. The following figures show this where the size of each band depends on the value of such index (the greater the value is the bigger the feature point would be plot).
+
+For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma _and _Beta_Global_ for electrodes every electrode. Even more for the experiment B, _Theta _does not show significant differences between the two clusters. 
+
+--TODO PLOT
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
+
+In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
+--TODO PLOT
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
+### 4.1.2 The relative percentage
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure10_MeanBandDifferencePercentage.png"/>
@@ -198,18 +209,6 @@ For summary of all previous figures showing the relative percentage difference w
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
 
-### 4.1.2 Absolute differences per electrode and band
-An interesting fact that can be seen by visualizing the data separately by the labels given by hierarchical clustering is where differences between healthy and sick patients are more significant. Thus has been measure in each feature computing the mean absolute difference between values of each set. These results can be seen in teh following figures where the size of each band depends on the value of such index (the greater the value is the bigger the feature point would be plot).
-
-For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma _and _Beta_Global_ for electrodes every electrode. Even more for the experiment B, _Theta _does not show significant differences between the two clusters. 
-
---TODO PLOT
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
-
-In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
---TODO PLOT
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 
 ## 4.2 Graph Correlations
 
