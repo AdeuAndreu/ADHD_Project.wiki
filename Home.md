@@ -172,7 +172,12 @@ After this discussion, the reader might think that we are back to square one and
 Later on, in the last stages of this capstone project, more information has been given to the authors. Apparently, the ratio of children without ADHD is larger than the other group, between two or three times. Consequently, the SOM and the hierarchical clustering might be the perfect choice. In the end, the hierarchical clustering has been chosen for two reasons. On the one hand, because of its tradition in medical and biological sciences. On the other hand, it allows to observe at first glance the similarity between patients and how they are being grouped sequentially. Summing up, the results from the hierarchical clustering are used for the Visualization (Section 5) and the decision of the majority voting for the labels in the Supervised Learning (Section 6).
 
 
-# 4. After clustering visualization
+# 4. After clustering Visualization
+
+
+
+
+
 Poner las gráficas con el mayority: Grafica 2d, grafos...
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/FIgure6_MeanBandPowerTotal%26Clustering2D.png"/>
 
