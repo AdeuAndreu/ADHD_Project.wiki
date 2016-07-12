@@ -105,7 +105,12 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 ## 3.4 Self Organising Maps 
 
-[Explanation]
+Self Organised Maps (SOM) is a type of neural network that use competitive learning to represent input data in a different representational space, normally in 2D. It is commonly used for representing data in lower dimensions as well as for clustering problems, and it is different from well known Artificial Neural Networks in the way that the learning stage of the representations is not perform using algorithms such as: back-propagation and gradient descent, but using competitive learning of the activation neurons.
+  
+Another good reason why SOMS are commonly used in unsupervised clustering problems, is because the activation of the neurons in the learning process take into account the activation of the neighborhood neurons during the learning stage, providing a very accurate topological property in the clustering. 
+
+SOM are well known to perform clustering task very accurate providing the capability of carrying out a good clustering for convex data, in contrast to classical methods such as: Kmeans and GMM.  Although, SOM are capable of providing good clustering representations, this representations provide high accuracy only with enough number of neurons for mapping the data. As a consequence, the computations of the SOM can be more expensive when compared with other clustering methods.
+
 
 #### Example of SOM Mappling for different number of clusters
 
