@@ -1,23 +1,18 @@
 # 1.Introduction
 
-* Explain ADHD 
-* Methods: el casco, preprocess data(tranformada fourier,bandas,bandpower ratio)
-* Source of the data: Starlab, proyecto Europeo
-
 ADHD (Attention-Deficit/Hyperactivity Disorder) is a mental disorder characterized by inattention, hyperactivity and impulsivity at higher levels than typical for a given level of development. Children with ADHD often have difficulties in school due, at least in part, to an inability to sit still for long periods of time, to follow classroom rules, and to attend to assignments. In addition, their behavior may be off-putting to peers, possibly resulting in social rejection.  What causes ADHD is not completely known some studies have shown that children with ADHD have slightly smaller brains, especially in frontal cortical areas (~5%) involved in executive functions (e.g., impulse control) and coordination of movements. Some recent reports  suggest that one possible biomarker for ADHD  is the increased EEG power in the theta band at rest.
 Electroencephalography (EEG) was the earliest measure used to systematically examine human brain cortical activity. The EEG is a record of the oscillations of brain electric potentials recorded from perhaps 20 to 256 electrodes attached to the human scalp. 
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure1_EEGChannelImage_v2.png" alt="Drawing" width="700" height="350" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure1_EEGChannelImage_v2.png" alt="Drawing" width="700" height="350" />
 
 This EEG potential fluctuations represent summed cortical potentials that arise from synchronous firing of large collections of neurons. Because the electrical potentials are recorded on the scalp, far from the cortical region or patch from which the signals originate, only electrical source potentials that are highly synchronous or spatially consistent are detectable in the scalp EEG signals. EEG scalp channel data sum these changing cortical source processes with excellent time resolution (1-10 ms) but relatively poor spatial resolution. Non-brain source processes (from eye movements, scalp muscles, line noise, etc.) also contribute to scalp EEG signals. 
 Voltage traces of EEG signals recorded from each electrode pair oscillate with mixtures off frequencies. EEG frequency ranges are categorized as:
 delta (1 to 4 Hz), theta (4 to 8 Hz), alpha (8 to 13 Hz) and beta (greater than 13 Hz). Very high frequencies (typically 30 to 40 Hz) are referred to as gamma activity. In order to extract form overall EEG signal the power or the relative weight of each frequency band Fast Fourier Transform and related methods for spectral analysis are  performed.
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure2_EEGsignal.png" width="600" height="300" />
 
-
-  These frequency bands often dominate particular human brain states, for example frequencies lower than about 1 or 2 Hz is dominant during deep sleep and in many coma and anesthesia states.  Also different combinations of these rhythms may be associated with behavioral or cognitive state, brain location, or by other criteria. As we mentioned before, in our particular case, the ADHD-patients show an increased frontocentral theta band activity and increased theta to beta (θ/β) power ratio during rest compared to non-ADHD controls. It is likely, therefore, to use these measures to characterize neurophysiological differences between and within ADHD and non-ADHD subjects and lead to more precise the clinical diagnosis. 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure2_EEGsignal.png" width="600" height="300" /> 
+These frequency bands often dominate particular human brain states, for example frequencies lower than about 1 or 2 Hz is dominant during deep sleep and in many coma and anesthesia states.  Also different combinations of these rhythms may be associated with behavioral or cognitive state, brain location, or by other criteria. As we mentioned before, in our particular case, the ADHD-patients show an increased frontocentral theta band activity and increased theta to beta (θ/β) power ratio during rest compared to non-ADHD controls. It is likely, therefore, to use these measures to characterize neurophysiological differences between and within ADHD and non-ADHD subjects and lead to more precise the clinical diagnosis. 
 The aim of our project  is to make a quantitative analysis of the EEG data of several ADHD and non-ADHD subjects and to develop a mathematical tool that classifies them in a  healthy or putative ADHD subjects.
-In order to achieve our goal the Starlab company has provided us with totally anonymized data of several subjects (with and without ADHD) doing free different tasks: attentional task, close eyes resting state task and open eyes resting state task. For each subject  the mean (over different time epochs)  band power  and mean band power ratio between two unknown frequencies  for 8 electrodes (Fp1, F3, C3, Fz, Cz, Fp2, F4 and C4, Fig. 1) and 7 frequency bands(Theta2+Alpha, Theta, Alpha, Global Beta, Top Beta, Bottom Beta and Gamma)  were supplied.  Also in a second subset of data band power and band power ratio for each time epoch was provided. 
+In order to achieve our goal the Starlab company has provided us with totally anonymized data of several subjects (with and without ADHD) performing free different tasks: attentional task, close eyes resting state task and open eyes resting state task. For each subject  the mean (over different time epochs)  band power  and mean band power ratio between two unknown frequencies  for 8 electrodes (Fp1, F3, C3, Fz, Cz, Fp2, F4 and C4, Fig. 1) and 7 frequency bands(Theta2+Alpha, Theta, Alpha, Global Beta, Top Beta, Bottom Beta and Gamma)  were supplied.  Also in a second subset of data band power and band power ratio for each time epoch was provided. 
  
 
 
@@ -27,19 +22,33 @@ In order to achieve our goal the Starlab company has provided us with totally an
 Verde: 0 seguramente sano 
 Rojo: 1 seguramente enfermo
 Nombrar lo de las epochs
+## 3.1. Mean Power and it’s time dependence :
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure3_BandPowerAllSubjects.png"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure4MeanPower.png"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure5MeanBandPower2D.png"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure8_MeanPowerEphocsExpAll.png"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Figure9_MeanPowerRatioEphocsExpAll.png"/>
+In order to acquire a deeper  knowledge of the provided data we started visualizing  some general parameters of the data. Firstly, as you can see in the next figure we started plotting the power of each frequency-band interval and for overall subjects in each different experiment. In each electrode we ordered the subjects by their decreasing value in the theta band :  The biggest variability between subjects was shown  in the smaller frequencies, especially in theta band. Unexpectedly , we also see a clear inverse correlation between theta peak and alpha peak for some of the electrodes( F3,C3 and C4) in Experiment B: When the theta peak decreases between subjects the alpha’s peak shows an increase. Comparable but smaller effect was shown for electrode C3 in the Experiment C. At this moment we don’t have any explanation of what is causing this effect.
 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure3_BandPowerAllSubjects.png"/>
 
 
+In order to appreciate the similarities or differences between experiments the mean power across subjects  for each band and electrode was plotted. The similarity between the experiment A and C was clear, but Experiment A showed a slightly higher peak for the theta band in electrodes CZ and FZ. The Experiment B showed a smaller power for most of  the electrodes and bands. These result help us to identify each spectrogram with the different 3 task  conditions: Knowing that A and C where similar but with a higher peak in theta in A, we determined that Experiment A was the attentional task, the experiment B  open eyes resting state task and accordingly the experiment C  the close eyes resting state task.
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure5MeanBandPower2D.png"/>
 
 
 
-MeanBandPower VS Band/ 2d superficie BandPower VS Band/3d Surface All sujects/Pairplot Correlaciones c4 para A,B y C / Matriz correlaciones
+
+
+
+
+
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure8_MeanPowerEphocsExpAll.png"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure9_MeanPowerRatioEphocsExpAll.png"/>
+
+
+
+
+
+
 ## 3.x Correlation matrix
 For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
 
