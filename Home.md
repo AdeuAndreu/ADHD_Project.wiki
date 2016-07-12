@@ -21,12 +21,11 @@ In order to extract information from the overall EEG signal, Fourier Transforms 
 In order to achieve this goal, Starlab has provided totally-anonymized data of several subjects (with and without ADHD) performing three different tasks: 1) attentional task, 2) close eyes resting state, and 3) open eyes resting state task. For each subject, the mean (over different time epochs) band power, as well as the mean band power ratio between two unknown frequencies is provided for 8 electrodes (Fp1, F3, C3, Fz, Cz, Fp2, F4 and C4) and 7 frequency bands (Theta2+Alpha, Theta, Alpha, Global Beta, Top Beta, Bottom Beta and Gamma). This means that for each patient, 64 features are given. Later, in a second subset of data, band power and band power ratio for each time epoch were provided.
 
 # 2. General Visualization
-## 2.1. Mean Power
+## 2.1. Band Powers
 
-In order to acquire a deeper knowledge of the provided data, it is desirable to visualize some general parameters of the data. Firstly, as it can be observed in the following figure, the power of each frequency-band interval for all the subjects in each different experiment has been plotted. In each electrode, the subjects have been ordered by their decreasing value in the theta band: the largest variability between subjects is shown for smaller frequencies, especially in theta band. Unexpectedly, a clear inverse correlation between the theta peak and alpha peak for some of the electrodes (F3, C3 and C4) in Experiment B has been found: when the theta peak decreases between subjects the alpha peak shows an increase. Similarly but with a smaller effect has been observed for electrode C3 in the Experiment C.
+Fir the sake of acquiring a deeper knowledge of the provided data, it is desirable to visualize some general parameters of the data. Firstly, as it can be observed in the following figure, the power of each frequency-band interval for all the subjects in each different experiment has been plotted. In each electrode, the subjects have been ordered by their decreasing value in the theta band: the largest variability between subjects is shown for smaller frequencies, especially in theta band. Unexpectedly, a clear inverse correlation between the theta peak and alpha peak for some of the electrodes (F3, C3 and C4) in Experiment B has been found: when the theta peak decreases between subjects the alpha peak shows an increase. Similarly but with a smaller effect has been observed for electrode C3 in the Experiment C.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure3_BandPowerAllSubjects.png"/>
-
 
 In order to appreciate the similarities or differences between experiments the mean power across subjects  for each band and electrode was plotted. The similarity between the experiment A and C was clear, but Experiment A showed a slightly higher peak for the theta band in electrodes CZ and FZ. The Experiment B showed a smaller power for most of  the electrodes and bands. This result helps us to identify each spectrogram with the different 3 task  conditions: Knowing that A and C where similar but with a higher peak in theta in A, we determined that Experiment A was the attentional task, the experiment B  open eyes resting state task and accordingly the experiment C  the close eyes resting state task.
 
@@ -38,7 +37,7 @@ We also analyzed the temporal dependency of the mean power and power ratio (not 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure8_MeanPowerEphocsExpAll.png"/>
 
 
-## 2.2. Correlation matrix
+## 2.2. Correlations
 For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
 
 Experiment A and electrode C4
