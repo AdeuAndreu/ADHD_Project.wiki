@@ -122,7 +122,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 All the details of this procedure can be found in the following notebook:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/UnsupervisedLearning/uLearning%20Self%20Organised%20Maps%20SOM.ipynb ">Self Organising Maps</a>
 
-## 4.5 Gaussian Mixtures Models 
+## 3.5 Gaussian Mixtures Models 
 
 GMM is a model—based approach in which clustering takes place in the model space, which is representative of the observed patterns by the generative model for each class. The GMM models the data by its generative phenomenon. The metric used in GMM is not Euclidean distance but Mahaianobis distance, which scales the observations to unit variance and zero mean. This distance is the probabilistic distance between a sample observation and a given data point. Therefore, the measure applied for clustering is the likelihood of a point within a given gaussian probability distribution.  It is of great interest to highlight that GMM is widely use in unsupervised clustering for showing great better clustering performance in con comparison with other conventional model—free approaches methods such as: Fuzzy c-means and the already widely known Kmeans. 
 
@@ -149,7 +149,7 @@ More references to this method can be found in <a href="https://books.google.es/
 
 
 
-## 4.6 Metrics for evaluating clustering
+## 3.6 Metrics for evaluating clustering
 
 Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this and talk about the Silhouette whenever is used.
 
@@ -158,7 +158,7 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 [Add graps for sillhouette as examples]
 
 
-## 4.6 Summary of Cluster Analysis
+## 3.7 Summary of Cluster Analysis
 
 
 After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. According to the bibliography, Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. Actually, this statement come to light in the following figure.
@@ -172,11 +172,11 @@ After this discussion, the reader might think that we are back to square one and
 Later on, in the last stages of this capstone project, more information has been given to the authors. Apparently, the ratio of children without ADHD is larger than the other group, between two or three times. Consequently, the SOM and the hierarchical clustering might be the perfect choice. In the end, the hierarchical clustering has been chosen for two reasons. On the one hand, because of its tradition in medical and biological sciences. On the other hand, it allows to observe at first glance the similarity between patients and how they are being grouped sequentially. Summing up, the results from the hierarchical clustering are used for the Visualization (Section 5) and the decision of the majority voting for the labels in the Supervised Learning (Section 6).
 
 
-# 5. Visualization
+# 4. After clustering visualization
 Poner las gráficas con el mayority: Grafica 2d, grafos...
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/FIgure6_MeanBandPowerTotal%26Clustering2D.png"/>
 
-## 5.1 Absolute differences per electrode and band
+## 4.1 Absolute differences per electrode and band
 An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
 
 Notice that Theta2+Alpha1 and Theta are the bands having the greates differences between patients' labels for every electrode and experiment. While differences are more significant in electrodes F2, Cz and C4 for the experiment A, for experimetn B there are no differences between electrodes and for experiment C the more significant differences are in electrodes C3 and C4.
@@ -187,7 +187,7 @@ Notice that Theta2+Alpha1 and Theta are the bands having the greates differences
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 
-## 5.2 Graph Correlations
+## 4.2 Graph Correlations
 The correlation behavier between sick and healthy patients have been studied separetly and then compared. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/>
@@ -197,7 +197,7 @@ The correlation behavier between sick and healthy patients have been studied sep
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expC.png" alt="Drawing" />
 <img src=https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_08corr_expC.png alt="Drawing"/>
 
-# 6.Supervised learning:
+# 5.Supervised learning:
 Superficie 2d con los dos PCA comparando los distintos metodos
 
 ***
