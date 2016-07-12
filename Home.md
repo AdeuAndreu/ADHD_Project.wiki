@@ -211,12 +211,10 @@ Notice that Theta2+Alpha1 and Theta are the bands having the greates differences
 ## 4.3 Graph Correlations
 The correlation behavier between sick and healthy patients have been studied separetly and then compared. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expA.png" alt="Drawing"/>
 <img src=https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_08corr_expA.png alt="Drawing"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expB.png" alt="Drawing" />
-<img src=https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_08corr_expB.png alt="Drawing"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_expC.png" alt="Drawing" />
-<img src=https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_08corr_expC.png alt="Drawing"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpA.png" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpB.png"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
 
 # 5.Supervised learning:
 Superficie 2d con los dos PCA comparando los distintos metodos
