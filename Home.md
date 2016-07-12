@@ -221,4 +221,13 @@ The correlation behavier between sick and healthy patients have been studied sep
 # 5.Supervised learning:
 Superficie 2d con los dos PCA comparando los distintos metodos
 
+## Random Forest
+
+## Logistic regresion 
+
+## Support Vector Machines
+
+## Results supervised learning
+
+
 ***
