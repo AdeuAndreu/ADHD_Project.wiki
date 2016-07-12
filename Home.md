@@ -163,6 +163,11 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 
 After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. According to the bibliography, Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. Actually, this statement come to light in the following figure.
 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somALLpatientsClustering.png" alt="Drawing" width="200" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmALLpatientsClustering.png" alt="Drawing" width="200" height="200" /> 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/kmeansAllpatients.png" alt="Drawing" width="200" height="200/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/hierarchichalAllPatients.png" alt="Drawing" width="200" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/spectralAllPatients.png" alt="Drawing" width="200" height="200" />
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/barPlots_all_methods.png"/>
 
 For each clustering, this figure exhibits the sum of labels 0 and 1 for the different experiments. In other words, a simple way to observe the ratios between children diagnosed with ADHD and without it. In another direction, it is clear that the hierarchy-based clustering, as well as the SOM, do not have such constraints and classify the data in clusters of difference size.
