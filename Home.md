@@ -234,6 +234,11 @@ The behavior of the correlations between ADHD and no-ADHD patients has been stud
 Superficie 2d con los dos PCA comparando los distintos metodos
 
 ## Random Forest
+A Random Forest consists of a collection or ensemble of simple tree predictors, each capable of producing a response when presented with a set of predictor values. For classification problems, this response takes the form of a class membership, which associates, or classifies, a set of independent predictor values with one of the categories present in the dependent variable. Alternatively, for regression problems, the tree response is an estimate of the dependent variable given the predictors. The Random Forest algorithm was developed by Breiman.
+
+A Random Forest consists of an arbitrary number of simple trees, which are used to determine the final outcome.  For classification problems, the ensemble of simple trees vote for the most popular class. In the regression problem, their responses are averaged to obtain an estimate of the dependent variable. Using tree ensembles can lead to significant improvement in prediction accuracy (i.e., better ability to predict new data cases).
+
+Random Forest classification results and learning curves:
 
 ## Logistic regresion 
 
