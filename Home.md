@@ -6,8 +6,15 @@ ADHD (Attention-Deficit/Hyperactivity Disorder) is a mental disorder characteriz
 
 The EEG potential fluctuations arise from the synchronous firing of large collections of neurons. Because the electrical potentials are recorded on the scalp, far from the cortical region or patch from which the signals originate, only electrical source potentials that are highly synchronous or spatially consistent are detectable in the scalp EEG signals. EEG scalp channel data sum these changing cortical source processes with excellent time resolution (1-10 ms), but relatively poor spatial resolution. Non-brain source processes (from eye movements, scalp muscles, line noise, etc) also contribute to scalp EEG signals. 
 
-Voltage traces of EEG signals recorded from each electrode pair oscillate with mixtures off frequencies. EEG frequency ranges are categorized as:
-delta (1 to 4 Hz), theta (4 to 8 Hz), alpha (8 to 13 Hz) and beta (greater than 13 Hz). Very high frequencies (typically 30 to 40 Hz) are referred to as gamma activity. In order to extract form overall EEG signal the power or the relative weight of each frequency band Fast Fourier Transform and related methods for spectral analysis are  performed.
+The EEG potential fluctuations arise from the synchronous firing of large collections of neurons. Because the electrical potentials are recorded on the scalp, far from the cortical region or patch from which the signals originate, only electrical source potentials that are highly synchronous or spatially consistent are detectable in the scalp EEG signals. EEG scalp channel data sum these changing cortical source processes with excellent time resolution (1-10 ms), but relatively poor spatial resolution. Non-brain source processes (from eye movements, scalp muscles, line noise, etc) also contribute to scalp EEG signals. These voltage traces of EEG signals are a superposition of many periodic signals and the ranges of the associated frequencies are categorized as follows:
+
+- Delta band: from 1 to 4 Hz.
+- Theta band: from 4 to 8 Hz.
+- Alpha band: from 8 to 13 Hz.
+- Beta band: from 13 to 30 Hz.
+- Gamma band: from 30 to 40 Hz. 
+
+In order to extract information from the overall EEG signal, Fourier Transform and related spectral methods are usually employed to obtain the relative weight of each frequency band.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure2_EEGsignal.png" width="600" height="300" /> 
 These frequency bands often dominate particular human brain states, for example frequencies lower than about 1 or 2 Hz is dominant during deep sleep and in many coma and anesthesia states.  Also different combinations of these rhythms may be associated with behavioral or cognitive state, brain location, or by other criteria. As we mentioned before, in our particular case, the ADHD-patients show an increased frontocentral theta band activity and increased theta to beta (θ/β) power ratio during rest compared to non-ADHD controls. It is likely, therefore, to use these measures to characterize neurophysiological differences between and within ADHD and non-ADHD subjects and lead to more precise the clinical diagnosis. 
