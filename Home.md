@@ -107,13 +107,16 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 Self Organised Maps (SOM) is a type of neural network that use competitive learning to represent input data in a different representational space, normally in 2D. It is commonly used for representing data in lower dimensions as well as for clustering problems, and it is different from well known Artificial Neural Networks in the way that the learning stage of the representations is not perform using algorithms such as: back-propagation and gradient descent, but using competitive learning of the activation neurons.
   
-Another good reason why SOMS are commonly used in unsupervised clustering problems, is because the activation of the neurons in the learning process take into account the activation of the neighborhood neurons during the learning stage, providing a very accurate topological property in the clustering. 
+Another good reason why SOMS are commonly used in unsupervised clustering problems, is because the activation of the neurons in the learning process take into account the activation of the neighborhood neurons during the learning stage, this means that points of data that are close to each other tend to intrinsically fire the same group of neurons that are close to each other. Thus, preserving a good topological property in the clustering. 
 
-SOM are well known to perform clustering task very accurate providing the capability of carrying out a good clustering for convex data, in contrast to classical methods such as: Kmeans and GMM.  Although, SOM are capable of providing good clustering representations, this representations provide high accuracy only with enough number of neurons for mapping the data. As a consequence, the computations of the SOM can be more expensive when compared with other clustering methods.
+SOM are well known to perform clustering task very accurate providing the capability of carrying out a good clustering for convex data, in contrast to classical methods such as: Kmeans and GMM.  Although, SOM are capable of providing good clustering representations, this representations provide high accuracy only with enough number of neurons for mapping the data. As a consequence, the computations of the SOM can be very expensive when compared with other clustering methods. 
+
+Four our unsupervised learning, we did not had a huge data set that could have given us a computational draw back. For this reason we could train SOM with a faire among of neurons that provided a good cluster performance similar to the one achieved with the Hierarchical clustering. 
 
 
-#### Example of SOM Mappling for different number of clusters
+#### Example of SOM Mapping for different number of clusters
 
+This is an example of how SOM carry out the clustering for different values of K in experiment B of our data.  
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somAMappingOfTheNet.png" alt="Drawing" width="1000" height="300" />
 
 ### Clustering results for A B C
