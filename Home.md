@@ -15,14 +15,11 @@ The aim of our project  is to make a quantitative analysis of the EEG data of se
 In order to achieve our goal the Starlab company has provided us with totally anonymized data of several subjects (with and without ADHD) performing free different tasks: attentional task, close eyes resting state task and open eyes resting state task. For each subject  the mean (over different time epochs)  band power  and mean band power ratio between two unknown frequencies  for 8 electrodes (Fp1, F3, C3, Fz, Cz, Fp2, F4 and C4, Fig. 1) and 7 frequency bands(Theta2+Alpha, Theta, Alpha, Global Beta, Top Beta, Bottom Beta and Gamma)  were supplied.  Also in a second subset of data band power and band power ratio for each time epoch was provided. 
  
 
-
-# 2.Outline
-
-# 3. General Visualization
+# 2. General Visualization
 Verde: 0 seguramente sano 
 Rojo: 1 seguramente enfermo
 Nombrar lo de las epochs
-## 3.1. Mean Power and it’s time dependence :
+## 2.1. Mean Power and it’s time dependence :
 
 In order to acquire a deeper  knowledge of the provided data we started visualizing  some general parameters of the data. Firstly, as you can see in the next figure we started plotting the power of each frequency-band interval and for overall subjects in each different experiment. In each electrode we ordered the subjects by their decreasing value in the theta band :  The biggest variability between subjects was shown  in the smaller frequencies, especially in theta band. Unexpectedly , we also see a clear inverse correlation between theta peak and alpha peak for some of the electrodes( F3,C3 and C4) in Experiment B: When the theta peak decreases between subjects the alpha’s peak shows an increase. Comparable but smaller effect was shown for electrode C3 in the Experiment C. At this moment we don’t have any explanation of what is causing this effect.
 
@@ -39,11 +36,7 @@ We also analyzed the temporal dependency of the mean power and power ratio (not 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure8_MeanPowerEphocsExpAll.png"/>
 
 
-
-
-
-
-## 3.x Correlation matrix
+## 2.2 Correlation matrix
 For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
 
 Experiment A and electrode C4
