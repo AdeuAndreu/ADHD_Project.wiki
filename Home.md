@@ -176,6 +176,10 @@ Later on, in the last stages of this capstone project, more information has been
 
 
 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure10_MeanBandDifferencePercentage.png/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure11_MeanBandRatioDifferencePercentage.png/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure12_MeanBandDifferencePercentageAllExp2D.png/>
+
 
 
 Poner las gráficas con el mayority: Grafica 2d, grafos...
