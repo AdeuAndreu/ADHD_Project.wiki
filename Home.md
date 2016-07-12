@@ -182,7 +182,8 @@ Later on, in the last stages of this capstone project, more information has been
 
 # 4. After clustering Visualization
 
-## 4.1 The relative percentage difference per electrode and band
+## 4.1 Difference per electrode and band
+### 4.1.1 The relative percentage
 In this section, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
 
@@ -197,7 +198,7 @@ For summary of all previous figures showing the relative percentage difference w
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
 
-## 4.2 Absolute differences per electrode and band
+### 4.1.2 Absolute differences per electrode and band
 An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
 
 Notice that Theta2+Alpha1 and Theta are the bands having the greates differences between patients' labels for every electrode and experiment. While differences are more significant in electrodes F2, Cz and C4 for the experiment A, for experimetn B there are no differences between electrodes and for experiment C the more significant differences are in electrodes C3 and C4.
@@ -209,9 +210,9 @@ Notice that Theta2+Alpha1 and Theta are the bands having the greates differences
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 
 ## 4.3 Graph Correlations
+--TODO
 The correlation behavier between sick and healthy patients have been studied separetly and then compared. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
 
-<img src=https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/all_graphs_08corr_expA.png alt="Drawing"/>
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpA.png" />
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpB.png"/>
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
