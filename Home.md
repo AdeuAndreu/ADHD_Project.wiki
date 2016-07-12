@@ -231,7 +231,7 @@ The behavior of the correlations between ADHD and no-ADHD patients has been stud
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
 
 # 5.Supervised learning:
-Superficie 2d con los dos PCA comparando los distintos metodos
+After performing several no supervised methods as to gather knowledge of the posible representation of our cluster of data belonging to ADHD and healthy patients. We carried out the training of a supervised learning algorithm with two motivations in mind.  The firs motivation was to provide a predictive model of ADHD patients that could possibly be tested as a case study.  The second, to shed light to the finding of the most relevant features for detecting Biomarkers of the ADHD disease and to support the findings in the correlations of our data analysis. Although, our supervised learning don't have well known target labels and it takes into account the output labels from our unsupervised methods.  It brings out an approach to identify most relevant features as well as a methodology to score the value of our unsupervised clustering within the context of our ADHD study. 
 
 ## Random Forest
 A Random Forest consists of a collection or ensemble of simple tree predictors, each capable of producing a response when presented with a set of predictor values. For classification problems, this response takes the form of a class membership, which associates, or classifies, a set of independent predictor values with one of the categories present in the dependent variable. Alternatively, for regression problems, the tree response is an estimate of the dependent variable given the predictors. The Random Forest algorithm was developed by Breiman.
@@ -239,6 +239,9 @@ A Random Forest consists of a collection or ensemble of simple tree predictors, 
 A Random Forest consists of an arbitrary number of simple trees, which are used to determine the final outcome.  For classification problems, the ensemble of simple trees vote for the most popular class. In the regression problem, their responses are averaged to obtain an estimate of the dependent variable. Using tree ensembles can lead to significant improvement in prediction accuracy (i.e., better ability to predict new data cases).
 
 Random Forest classification results and learning curves:
+[PCA result image]
+[Learning curve]
+[write down the measures: acc,precison, recall, f1-score]
 
 ## Logistic regresion 
 
