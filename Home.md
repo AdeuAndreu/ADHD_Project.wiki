@@ -129,7 +129,7 @@ This is an example of how SOM carry out the clustering for different values of K
 
 ### NoteBook
 All the details of this procedure can be found in the following notebook:
-<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/UnsupervisedLearning/uLearning%20Self%20Organised%20Maps%20SOM.ipynb ">Self Organising Maps</a>
+<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/UnsupervisedLearning/uLearning%20Self%20Organised%20Maps%20SOM.ipynb">Self Organising Maps</a>
 
 ## 3.5 Gaussian Mixtures Models 
 
