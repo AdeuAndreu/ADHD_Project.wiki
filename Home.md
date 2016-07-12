@@ -1,4 +1,4 @@
-# 1.Introduction
+# 1. Introduction
 
 ADHD (Attention-Deficit/Hyperactivity Disorder) is a mental disorder characterized by inattention, hyperactivity and impulsivity at higher levels than typical for a given level of development. Children with ADHD often have difficulties in school due, at least in part, to an inability to sit still for long periods of time, to follow classroom rules, and to attend to assignments. In addition, their behavior may be off-putting to peers, possibly resulting in social rejection.  What causes ADHD is not completely known some studies have shown that children with ADHD have slightly smaller brains, especially in frontal cortical areas (~5%) involved in executive functions (e.g., impulse control) and coordination of movements. Some recent reports  suggest that one possible biomarker for ADHD  is the increased EEG power in the theta band at rest.
 Electroencephalography (EEG) was the earliest measure used to systematically examine human brain cortical activity. The EEG is a record of the oscillations of brain electric potentials recorded from perhaps 20 to 256 electrodes attached to the human scalp. 
@@ -36,7 +36,7 @@ We also analyzed the temporal dependency of the mean power and power ratio (not 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure8_MeanPowerEphocsExpAll.png"/>
 
 
-## 2.2 Correlation matrix
+## 2.2. Correlation matrix
 For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
 
 Experiment A and electrode C4
@@ -47,7 +47,7 @@ Experiment C and electrode C4
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_B/C3Experimento%20B.png" alt="Drawing"/>
 
 
-# 4.Clustering
+# 3. Clustering
 
 In principle, the main objective of the present work is the classification of the patients in two categories: children with and without ADHD. Since no prior information about the patients is known, from the Data Science point of view, this is a problem of Unsupervised Learning. Such method contains all kinds of techniques that try to summarize and give insight into the main features of the data. Among them, the most famous is the cluster analysis. The core idea behind clustering is the partition of data into groups under some kind of similarity criteria when no predefined categories/classes are available.
 
@@ -61,7 +61,7 @@ There is a wide variety of clustering methods and each one of them possesses pro
 
 Besides clustering the data, it is also crucial to do a proper representation. For instance, in our case, the number of features is 64, so it is impossible to make a plot of the full feature space. For this reason a dimensionality reduction technique is necessary and the Principal Component Analysis (PCA) is the choice. This a statistical procedure that decomposes a multivariate set of data in a set of successive orthogonal components that explain a maximum amount of the variance. In a nutshell, representations in a two-dimensional PCA-space suffice to visualize the patients and the results of the clustering, which are labelled with 0 or 1 in all the subsequent plots.
 
-## 4.1. K-means Clustering
+## 3.1. K-means Clustering
 
 The K-means Clustering is the simplest, as well as the most widespread method for clustering. Essentially, the algorithm clusters data by trying to separate samples in groups of equal variance. The resulting clusters tend to be convex and spherical, which is not necessarily true. In addition, and  as it occurs with many clustering methods, the number of clusters has to be prescribed beforehand. Since we are interested in classifying the data in two clusters (ADHD/no-ADHD patients), this is not a problem, but it is important to measure the performance of the clustering. This is where the Silhouette Coefficient comes into play.
 
@@ -72,7 +72,7 @@ The Silhouette Coefficient is calculated using the mean intra-cluster distance a
 
 In principle, the score is higher when clusters are dense and well-separated, which relates to a standard concept of a cluster. The top figures represent the results from the K-means clustering for the three experiments in the space of the two main PCA components. For Experiment A, the data is sparse, but well-separated, while in the other two cases (B and C), it is the opposite. This explains the fact that the values of the Silhouette Coefficients are not that high, despite the algorithm is capable of separating both sets quite efficiently.
 
-## 4.2. Hierarchical Clustering
+## 3.2. Hierarchical Clustering
 
 Besides being an interesting clustering technique, hierarchical clustering might be potentially really useful for the purpose of diagnosis. In hierarchical clustering, algorithms build nested clusters by merging or splitting them successively. This hierarchy of clusters is represented with a tree diagram called dendrogram. In fact, this is an appropriate method of clustering because of its interpretability and, in our scenario, it can be observed how patients are grouped.
 
@@ -92,7 +92,7 @@ Whatever the case, hierarchical clustering provides a good classification of all
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_hierarchical.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_hierarchical.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_hierarchical.png" alt="Drawing" width="200" height="200" />
 
-## 4.3. Spectral Clustering
+## 3.3. Spectral Clustering
 
 In contrast with the previous types, spectral clustering takes advantage of the idea of connectivity. As its name indicates, connectivity exploits the idea of how well connected are the sample points; in other words, how similar are they. For this reason, computing the similarity matrix (sometimes also called affinity matrix) is essential and represents the first step. This matrix contains the distances between one sample point and the other ones. Since the distance of one point and itself is zero, the elements of the diagonal of the affinity matrix are zero. In order to be consistent with the previous clusterings, the Euclidean distance is again considered. Afterwards, this matrix is eigen-decomposed via spectral methods and the clustering is performed to the resulting eigenvectors. All these technical operations are performed by the Scikit-Learn. However, as it occurs with many clustering methods, the number of clusters is an input that has to be prescribed.
 
@@ -102,7 +102,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_spectral.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_spectral.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_spectral.png" alt="Drawing" width="200" height="200" />
 
-## 4.4 Self Organising Maps 
+## 3.4 Self Organising Maps 
 
 [Explanation]
 
