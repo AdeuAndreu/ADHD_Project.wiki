@@ -183,11 +183,15 @@ Later on, in the last stages of this capstone project, more information has been
 # 4. After clustering Visualization
 Once the clustering is done, it's interesting to visualize differences between sick and healthy labeled patients using several indicators that are explied bellow. In this secction, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
 
-## 4.1 Difference per electrode and band
-### 4.1.2 Absolute differences per electrode and band
-An interesting fact that can be visualized is which differences between features values for healthy and sick patients are more significant. Thus have been measure computing the mean absolute difference between values of each patient's set. The following figures show this where the size of each band depends on the value of such index (the greater the value is the bigger the feature point would be plot).
+# 4. After clustering Visualization
+Once the clustering is done, it's interesting to visualize differences between sick and healthy labeled patients using several indicators that are explied bellow. In this secction, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
 
-For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma _and _Beta_Global_ for electrodes every electrode. Even more for the experiment B, _Theta _does not show significant differences between the two clusters. 
+## 4.1 Difference per electrode and band
+An interesting fact that can be visualized is which differences between features values for healthy and sick patients are more significant. For this aim two indices have been plot. The first one will show the absolute differences and gives a first and easy clue to decide which bands and electrode lead to a greater disparity between the two sets of patients. The second one shows such differences more in detail plotting the relative percentage differences, this way one can see the behaviour of the comparation.
+### 4.1.2 The absolute normalized differences 
+The folowing figures shows the mean absolute difference between values of each patient's set, thus the size of each band depends on the value of such index - the greater the value is the bigger the feature point would be plot.
+
+For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma_ and _Beta Global_ for electrodes every electrode. Even more for the experiment B, _Theta_ does not show significant differences between the two clusters. 
 
 --TODO PLOT
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
@@ -196,7 +200,7 @@ For experiments A and B the greatest differences can be seen in bands _Theta2+Al
 In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
 --TODO PLOT
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
-### 4.1.2 The relative percentage
+### 4.1.2 The relative percentage differences
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure10_MeanBandDifferencePercentage.png"/>
