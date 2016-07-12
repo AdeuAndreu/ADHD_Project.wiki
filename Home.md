@@ -21,12 +21,9 @@ In order to extract information from the overall EEG signal, Fourier Transforms 
 In order to achieve this goal, Starlab has provided totally-anonymized data of several subjects (with and without ADHD) performing three different tasks: 1) attentional task, 2) close eyes resting state, and 3) open eyes resting state task. For each subject, the mean (over different time epochs) band power, as well as the mean band power ratio between two unknown frequencies is provided for 8 electrodes (Fp1, F3, C3, Fz, Cz, Fp2, F4 and C4) and 7 frequency bands (Theta2+Alpha, Theta, Alpha, Global Beta, Top Beta, Bottom Beta and Gamma). This means that for each patient, 64 features are given. Later, in a second subset of data, band power and band power ratio for each time epoch were provided.
 
 # 2. General Visualization
-Verde: 0 seguramente sano 
-Rojo: 1 seguramente enfermo
-Nombrar lo de las epochs
-## 2.1. Mean Power and it’s time dependence :
+## 2.1. Mean Power
 
-In order to acquire a deeper  knowledge of the provided data we started visualizing  some general parameters of the data. Firstly, as you can see in the next figure we started plotting the power of each frequency-band interval and for overall subjects in each different experiment. In each electrode we ordered the subjects by their decreasing value in the theta band :  The biggest variability between subjects was shown  in the smaller frequencies, especially in theta band. Unexpectedly , we also see a clear inverse correlation between theta peak and alpha peak for some of the electrodes( F3,C3 and C4) in Experiment B: When the theta peak decreases between subjects the alpha’s peak shows an increase. Comparable but smaller effect was shown for electrode C3 in the Experiment C. At this moment we don’t have any explanation of what is causing this effect.
+In order to acquire a deeper knowledge of the provided data, it is desirable to visualize some general parameters of the data. Firstly, as it can be observed in the following figure, the power of each frequency-band interval for all the subjects in each different experiment has been plotted. In each electrode, the subjects have been ordered by their decreasing value in the theta band: the largest variability between subjects is shown for smaller frequencies, especially in theta band. Unexpectedly, a clear inverse correlation between the theta peak and alpha peak for some of the electrodes (F3, C3 and C4) in Experiment B has been found: when the theta peak decreases between subjects the alpha peak shows an increase. Similarly but with a smaller effect has been observed for electrode C3 in the Experiment C.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure3_BandPowerAllSubjects.png"/>
 
