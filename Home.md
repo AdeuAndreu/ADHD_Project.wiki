@@ -210,8 +210,8 @@ Notice that Theta2+Alpha1 and Theta are the bands having the greates differences
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 
 ## 4.3 Graph Correlations
---TODO
-The correlation behavier between sick and healthy patients have been studied separetly and then compared. For this aim, we have drawn for each set graphs with nodes all possible combinations electrode-band and weighted edges colored depending their Pearson correlation value. Even more, to compare the correlations between both labeled patients, a third graph with same nodes and edge the absolute difference between correlation in each set has been drawn as well.
+
+The behavior of the correlations between ADHD and no-ADHD patients has been studied separetely first, and then contrasted in an atttempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the possible combinations between electrodes and bands and the edges are colored according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpA.png" />
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpB.png"/>
