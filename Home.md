@@ -135,9 +135,7 @@ All the details of this procedure can be found in the following notebook:
 
 GMM is a model—based approach in which clustering takes place in the model space, which is representative of the observed patterns by the generative model for each class. The GMM models the data by its generative phenomenon. The metric used in GMM is not Euclidean distance but Mahaianobis distance, which scales the observations to unit variance and zero mean. This distance is the probabilistic distance between a sample observation and a given data point. Therefore, the measure applied for clustering is the likelihood of a point within a given gaussian probability distribution.  It is of great interest to highlight that GMM is widely use in unsupervised clustering for showing great better clustering performance in con comparison with other conventional model—free approaches methods such as: Fuzzy c-means and the already widely known Kmeans. 
 
-The key parameter to achieve most appropriate clustering is the type of gaussian distribution that is used, which in SKLearn are of the following types:
-
-<img src="http://scikit-learn.org/stable/_images/plot_gmm_classifier_001.png" alt="Drawing" width="400" height="400" /> 
+The key parameter to achieve most appropriate clustering is the type of gaussian distribution that is used, which in SKLearn are of the following types: Full, Tied, Spherial and Diag.  <a href="http://scikit-learn.org/stable/modules/mixture.html#gmm"> As shown in this examples.</a>
 
 In our case, we performed a grid search that showed the "tied" gaussian to perform best with our data.
 
