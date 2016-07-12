@@ -181,6 +181,7 @@ Later on, in the last stages of this capstone project, more information has been
 
 # 4. After clustering Visualization
 
+
 ## 4.1 Difference per electrode and band
 ### 4.1.1 The relative percentage
 In this section, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
@@ -198,17 +199,19 @@ For summary of all previous figures showing the relative percentage difference w
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
 
 ### 4.1.2 Absolute differences per electrode and band
-An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
+An interesting fact that can be seen by visualizing the data separately by the labels given by hierarchical clustering is where differences between healthy and sick patients are more significant. Thus has been measure in each feature computing the mean absolute difference between values of each set. These results can be seen in teh following figures where the size of each band depends on the value of such index (the greater the value is the bigger the feature point would be plot).
 
-Notice that Theta2+Alpha1 and Theta are the bands having the greates differences between patients' labels for every electrode and experiment. While differences are more significant in electrodes F2, Cz and C4 for the experiment A, for experimetn B there are no differences between electrodes and for experiment C the more significant differences are in electrodes C3 and C4.
+For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma _and _Beta_Global_ for electrodes every electrode. Even more for the experiment B, _Theta _does not show significant differences between the two clusters. 
 
+--TODO PLOT
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
-
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
 
+In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
+--TODO PLOT
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
 
-## 4.3 Graph Correlations
+## 4.2 Graph Correlations
 
 The behavior of the correlations between ADHD and no-ADHD patients has been studied separetely first, and then contrasted in an atttempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the possible combinations between electrodes and bands and the edges are colored according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set.
 
