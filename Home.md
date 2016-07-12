@@ -29,20 +29,14 @@ In order to acquire a deeper  knowledge of the provided data we started visualiz
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure3_BandPowerAllSubjects.png"/>
 
 
-In order to appreciate the similarities or differences between experiments the mean power across subjects  for each band and electrode was plotted. The similarity between the experiment A and C was clear, but Experiment A showed a slightly higher peak for the theta band in electrodes CZ and FZ. The Experiment B showed a smaller power for most of  the electrodes and bands. These result help us to identify each spectrogram with the different 3 task  conditions: Knowing that A and C where similar but with a higher peak in theta in A, we determined that Experiment A was the attentional task, the experiment B  open eyes resting state task and accordingly the experiment C  the close eyes resting state task.
+In order to appreciate the similarities or differences between experiments the mean power across subjects  for each band and electrode was plotted. The similarity between the experiment A and C was clear, but Experiment A showed a slightly higher peak for the theta band in electrodes CZ and FZ. The Experiment B showed a smaller power for most of  the electrodes and bands. This result helps us to identify each spectrogram with the different 3 task  conditions: Knowing that A and C where similar but with a higher peak in theta in A, we determined that Experiment A was the attentional task, the experiment B  open eyes resting state task and accordingly the experiment C  the close eyes resting state task.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure5MeanBandPower2D.png"/>
 
-
-
-
-
-
-
-
+We also analyzed the temporal dependency of the mean power and power ratio (not shown) across subjects for all the bands and electrodes. No systematic temporal fluctuations between subjects were found (as you can see the standard error bar is quite small) for the three experiments, the signal was quiet stable in all the different cases.
+ So for simplicity, we decided that for the next steps we were going to use the overall power and power ratio. This generalization is regularly done in EEG studies.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure8_MeanPowerEphocsExpAll.png"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure9_MeanPowerRatioEphocsExpAll.png"/>
 
 
 
