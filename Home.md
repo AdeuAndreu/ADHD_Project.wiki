@@ -174,7 +174,7 @@ Later on, in the last stages of this capstone project, more information has been
 
 # 4. After clustering Visualization
 
-## 4.2 The relative percentage difference per electrode and band
+## 4.1 The relative percentage difference per electrode and band
 In this section, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
 
@@ -188,11 +188,6 @@ For summary of all previous figures showing the relative percentage difference w
 
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
-
-
-
-Poner las gráficas con el mayority: Grafica 2d, grafos...
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/FIgure6_MeanBandPowerTotal%26Clustering2D.png"/>
 
 ## 4.2 Absolute differences per electrode and band
 An interesting fact that can be seen by visualizing the data separately by the labels given by teh majority algorithm is where differences between healthy and sick patients are more significant. Thus have been measure in each feature computing the mean absolute difference between values of each set. Then, features have been scatter plot with size deppending on the value of such index (the greater the value is the bigger the feature point would be plot).
