@@ -229,7 +229,7 @@ So far, as seen in previous figures, depending on the experiment and subject ban
 All the details of section 4 can be found in the following notebooks:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a>
 
-# 5. Supervised learning:
+# 5. Supervised learning
 
 After performing several unsupervised methods (see section 3) in order to gather knowledge of the possible classification of subjects between ADHD and healthy patients, we carried out the training of a supervised learning algorithm. Our main motivation was to provide a predictive model of ADHD patients that could possibly be tested as a case study.  An additional motivation was to shed light to the finding of the most relevant features for detecting Biomarkers of the ADHD disease and to support the findings in the correlations of our data analysis. Although our supervised learning does not have well known target labels and it takes into account the output labels from our unsupervised methods (see section 3.6), it brings out an approach to identify most relevant features as well as a methodology to score the value of our unsupervised clustering within the context of our ADHD study. Contrary to the visualization results shown above in section 4, the support feature importance of our classifier did not provide clear evidence of the relevance of one particular feature, and we have not found conclusive results in this direction.
 
@@ -270,7 +270,7 @@ The learning curve and the k-folds cross-validation for the SVC linear method ha
 
 The procedure for our supervised learning can be found in the following Notebook <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/SupervisedLearning/Supervised_Learning_AD_plots-V3.ipynb">Supervised_Learning_AD_plots-V3</a>
 
-# 6. Conclusions:
+# 6. Conclusions
 
 We have performed a blind analysis of EEG data in order to determine whether numerical techniques can help provide increasing understanding of ADHD diagnosis. Our data consisted of EEG signal power measurements from 8 different electrodes located in different cortical areas averaged at 7 different frequency ranges, measured for 335 subjects (ADHD diagnosed and non-ADHD) in 3 different experiments classified as A, B  and C. In addition band power ratio and temporal dependency of the epochs were provided. The main results of our data analysis include:
 * 2D visualization of the features have helped us distinguish between experiments and to assign A, B, C labels onto the tasks performed in each of them. 
