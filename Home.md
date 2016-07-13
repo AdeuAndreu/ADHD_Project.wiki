@@ -38,7 +38,7 @@ We also analyzed the temporal dependency of the mean power and power ratio (not 
 
 
 ## 2.2. Correlations
-For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a patient (section 5).
+For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a subject (section 4).
 
 Experiment A and electrode C4
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/pairplots/Experimento_A/C3Experimento%20A.png" alt="Drawing"/>
@@ -239,6 +239,9 @@ Anothe index that can determine how different correlation patters and where are 
 
 So far, as seen in previous figures, depending on the experiment and subject bands have different behaviours. For instance, while experiment A (most left picture above) shows differences mainly in C3, Fz - Gamma and F3, Cz, C4 - Alpha, experiment C still has differences in same electrodes for band alpha but in addition one can see that F3 - Theta2+Alpha1, F4 - Theta, C4 - Gamma and C4-Beta Global are the ones leading to the gretest connectivity difference between healthy and sick patients. For experiment C greatest differences are in C3, F4 - Beta Global and Fz, Cz, C3 amd C4 - Gamma. Also, for experiments A and C the band Theat does not show significant differences in any elctrode.
 
+### NoteBook
+All the details of section 4 can be found in the following notebooks:
+<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a>
 
 # 5.Supervised learning:
 After performing several no supervised methods as to gather knowledge of the posible representation of our cluster of data belonging to ADHD and healthy patients. We carried out the training of a supervised learning algorithm with two motivations in mind.  The first motivation was to provide a predictive model of ADHD patients that could possibly be tested as a case study.  The second, to shed light to the finding of the most relevant features for detecting Biomarkers of the ADHD disease and to support the findings in the correlations of our data analysis. Although, our supervised learning don't have well known target labels and it takes into account the output labels from our unsupervised methods.  It brings out an approach to identify most relevant features as well as a methodology to score the value of our unsupervised clustering within the context of our ADHD study. 
