@@ -226,6 +226,7 @@ Another index that can determine how different are correlation patterns and wher
 
 So far, as seen in previous figures, depending on the experiment and subject bands have different behaviours. For instance, while experiment A (most left picture above) shows differences mainly in C3, Fz - Gamma and F3, Cz, C4 - Alpha, experiment C still has differences in same electrodes for band alpha but in addition one can see that F3 - Theta2+Alpha1, F4 - Theta, C4 - Gamma and C4-Beta Global are the ones leading to the greatest connectivity difference between healthy and sick patients. For experiment C greatest differences are in C3, F4 - Beta Global and Fz, Cz, C3 and C4 - Gamma. Also, for experiments A and C the band Theta does not show significant differences in any electrode. As an example , in the following figure tho connectivity maps for the _Theta_ and _Beta_Global bands:
 
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure14_ConectivityExpBTheta%26BethaGlobal.png" alt="Drawing" /> 
 
 All the details of section 4 can be found in the following notebooks:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a>
