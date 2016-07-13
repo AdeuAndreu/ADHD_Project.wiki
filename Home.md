@@ -244,11 +244,12 @@ Results for the learning curve for the supervised learning are shown in the figu
 
 Random Forest classification results and learning curves:
 
-[IMAGE_LearningRF]
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20Random%20Forest-ExpB.png" alt="Drawing" width="200" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-RandomForestExpB.png" width="200" height="200" />
 
 In order to evaluate the accuracy of the Random Forest learning algorithm we have calculated the k-folds cross-validation, which consists on partitioning the data sample into n_folds complementary subsets. We have analysed the variation of the accuracy, f1-score, precision and recall as a function of the number of subsets n_folds.
 
-Precision is calculated using : True Positives/(True Positives + False Positives), this measures tells how relevant is the classifier to correctly classify a random input.
+Precision is calculated using : True Positives/(True Positives + False Positives), this measure reflects how relevant is the classifier to correctly classify a random input.
 
 Recall is calculated using : True Positives/(True Positives + False Negatives), this measure tells how complete is the classifier to correctly classify a randomly selected input. Another interpretation for precision and recall is as follows. Precision is the average probability of relevant classification. Recall is the average probability of complete classification.  
 
