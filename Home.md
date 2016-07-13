@@ -272,8 +272,8 @@ The procedure for our supervised learning can be found in the following Notebook
 
 # 6. Conclusions:
 
-We have performed a blind analysis of EEG data in order to determine whether numerical techniques can help provide increasing understanding of ADHD diagnosis. Our data consisted of EEG signal power measurements from 8 different electrodes located in different cortical areas averaged at 7 different frequency ranges, measured for 335 subjects (ADHD diagnosed and non-ADHD) in 3 different experiments classified as A, B  and C. In addition band power ratio and temporal dependency of the epochs were provided. 
-* Visualization techniques have helped us distinguish between experiments and to assign A, B, C labels onto the tasks performed in each of them. 
+We have performed a blind analysis of EEG data in order to determine whether numerical techniques can help provide increasing understanding of ADHD diagnosis. Our data consisted of EEG signal power measurements from 8 different electrodes located in different cortical areas averaged at 7 different frequency ranges, measured for 335 subjects (ADHD diagnosed and non-ADHD) in 3 different experiments classified as A, B  and C. In addition band power ratio and temporal dependency of the epochs were provided. The main results of our data analysis include:
+* 2D visualization of the features have helped us distinguish between experiments and to assign A, B, C labels onto the tasks performed in each of them. 
 * We have performed several different clusterization methods to distinguish between healthy and ADHD subjects, and compared metrics and distributions. Taking into account the known distribution between healthy and ADHD subjects, we have chosen the labels of the one with highest imbalance between classes.
 * Training of supervised learning models using labels from supervised classification has been performed as a case study.
 * Visualization of the relative differences between healthy/ ADHD show that the more significative changes happen in the bands theta and beta and power ratio shows that the relevant  electrodes are C4,Cz,C3 .
