@@ -270,4 +270,10 @@ The learning curve and the k-folds cross-validation for the SVC linear method ha
 
 The procedure for our supervised learning can be found in the following Notebook <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/SupervisedLearning/Supervised_Learning_AD_plots-V3.ipynb">Supervised_Learning_AD_plots-V3</a>
 
+# 6. Conclusions:
+
+We have performed a blind analysis of EEG data in order to determine whether numerical techniques can help provide increasing understanding of ADHD diagnosis. Our data consisted on EEG signal power measurements from 8 different electrodes located in different cortical areas averaged at 7 different frequencies ranges, measured for 335 subjects (ADHD diagnosed and non-ADHD) in 3 different kinds of experiments classified as A, B  and C. In addition band power ratio strength and temporal dependency of the epochs were provided. 
+
+Visualization techniques have helped us distinguish between the types of experiments.
+
 ***
