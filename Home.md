@@ -264,9 +264,9 @@ SVMs are of special interest in clustering problems because they maximize the ma
 
 The learning curve and the k-folds cross-validation for the SVC linear method are shown below. A particular realization of the SVC algorithm shows similar F1-score as for the Random Forest method. 
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20SVC%20Linear-Exp%20B.png" alt="Drawing" width="200"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-SVMlinearExpB.png" alt="Drawing" width="200"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/SVCLinear-ExpB.png" alt="Drawing" width="200"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20SVC%20Linear-Exp%20B.png" alt="Drawing" width="300"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-SVMlinearExpB.png" alt="Drawing" width="300"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/SVCLinear-ExpB.png" alt="Drawing"/>
 
 
 The procedure for our supervised learning can be found in the following Notebook <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/SupervisedLearning/Supervised_Learning_AD_plots-V3.ipynb">Supervised_Learning_AD_plots-V3</a>
