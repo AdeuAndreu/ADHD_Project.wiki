@@ -260,16 +260,16 @@ In order to evaluate the accuracy of the Random Forest learning algorithm we hav
 
 Precision is calculated using : True Positives/(True Positives + False Positives), this measures tells how relevant is the classifier to correctly classify a random input.
 
-Recall is calculated using : True Positives/(True Positives + False Negatives), this measure tells how complete is the classifier to correctly classify a randomly selected input. Another interpretation for precision and recall is as follows. Precision is the average probability of relevant retrieval. Recall is the average probability of complete retrieval.  
+Recall is calculated using : True Positives/(True Positives + False Negatives), this measure tells how complete is the classifier to correctly classify a randomly selected input. Another interpretation for precision and recall is as follows. Precision is the average probability of relevant classification. Recall is the average probability of complete classification.  
 
-F1-measure is a measure that combines precision and recall is the harmonic mean of precision and recall, the traditional F-measure or balanced F-score: 2*Precision*Recall/Precision + Recall
+F1-measure is a measure that combines precision and recall is the harmonic mean of precision and recall, the traditional F-measure or balanced F-score: 2*Precision*Recall/Precision + Recall.  The F1-measure is of interest because it provides a metric that weights the precision and the recall of the classifier and so it provides an overall relevant score for relevance and completeness.
 
 [IMAGE_KFolds_RF]
 
 ## Support Vector Machines
 SVM are supervised learning models with associated learning algorithms that analyze data used for classification and regression analysis. Given a set of training examples, each marked for belonging to one of two categories, an SVM training algorithm builds a model that assigns new examples into one category or the other, making it a non-probabilistic binary linear classifier. An SVM model is a representation of the examples as points in space, mapped so that the examples of the separate categories are divided by a clear gap that is as wide as possible. New examples are then mapped into that same space and predicted to belong to a category based on which side of the gap they fall on.
 
-SVMs are of special interest in clustering problems becasue they  maximize the marginaround the separating hyperplane.  This means that in contrast to other supervised methods, SVMs find the linear function or hyper plane that best separate the training data. In fact, the decision function of the SVMs is fully specified by a subset of training samples, the support vectors.
+SVMs are of special interest in clustering problems because they maximize the margin around the separating hyperplane.  This means that in contrast to other supervised methods, SVMs find the linear function or hyper plane that best separate the training data. In fact, the decision function of the SVMs is fully specified by a subset of training samples, the support vectors.
 
 Results supervised learning
 
@@ -282,8 +282,7 @@ The learning curve and the k-folds cross-validation for the SVC linear method ar
 
 [Classification graph]
 
-
-### Notebook
- 
+[Put inside a link]
+The procedure for our unsupervised learning can be found in the following Notebook 
 
 ***
