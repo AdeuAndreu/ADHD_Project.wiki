@@ -262,11 +262,10 @@ SVM are supervised learning models with associated learning algorithms that anal
 
 SVMs are of special interest in clustering problems because they maximize the margin around the separating hyperplane.  This means that in contrast to other supervised methods, SVMs find the linear function or hyper plane that best separate the training data. In fact, the decision function of the SVMs is fully specified by a subset of training samples, the support vectors.
 
-The learning curve and the k-folds cross-validation for the SVC linear method are shown below. A particular realization of the SVC algorithm shows similar F1-score as for the Random Forest method. 
+The learning curve and the k-folds cross-validation for the SVC linear method have been calculated. A particular realization of the SVC algorithm, shown below, shows similar F1-score as for the Random Forest method. 
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20SVC%20Linear-Exp%20B.png" alt="Drawing" width="300"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-SVMlinearExpB.png" alt="Drawing" width="300"/>
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/SVCLinear-ExpB.png" alt="Drawing"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/SVCLinear-ExpB.png" alt="Drawing" width="300"/>
 
 
 The procedure for our supervised learning can be found in the following Notebook <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/SupervisedLearning/Supervised_Learning_AD_plots-V3.ipynb">Supervised_Learning_AD_plots-V3</a>
