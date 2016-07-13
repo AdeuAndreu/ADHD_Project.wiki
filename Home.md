@@ -104,7 +104,7 @@ In practice, a good heuristic procedure to infer the number of clusters is preci
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expA_spectral.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expB_spectral.png" alt="Drawing" width="200" height="200" /> <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/clustering/expC_spectral.png" alt="Drawing" width="200" height="200" />
 
-## 3.4 Self Organising Maps 
+## 3.4. Self Organising Maps 
 
 Self Organised Maps (SOM) is a type of neural network that use competitive learning to represent input data in a different representational space, normally in 2D. It is commonly used for representing data in lower dimensions as well as for clustering problems, and it is different from well known Artificial Neural Networks in the way that the learning stage of the representations is not perform using algorithms such as: back-propagation and gradient descent, but using competitive learning of the activation neurons.
   
@@ -131,7 +131,7 @@ This is an example of how SOM carry out the clustering for different values of K
 All the details of this procedure can be found in the following notebook:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/UnsupervisedLearning/uLearning%20Self%20Organised%20Maps%20SOM.ipynb">Self Organising Maps</a>
 
-## 3.5 Gaussian Mixtures Models 
+## 3.5. Gaussian Mixtures Models 
 
 GMM is a model—based approach in which clustering takes place in the model space, which is representative of the observed patterns by the generative model for each class. The GMM models the data by its generative phenomenon. The metric used in GMM is not Euclidean distance but Mahaianobis distance, which scales the observations to unit variance and zero mean. This distance is the probabilistic distance between a sample observation and a given data point. Therefore, the measure applied for clustering is the likelihood of a point within a given gaussian probability distribution.  It is of great interest to highlight that GMM is widely use in unsupervised clustering for showing great better clustering performance in con comparison with other conventional model—free approaches methods such as: Fuzzy c-means and the already widely known Kmeans. 
 
@@ -156,7 +156,7 @@ More references to this method can be found in <a href="https://books.google.es/
 
 
 
-## 3.6 Data representation.
+## 3.6. Data representation.
 []
 
 Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this and talk about the Silhouette whenever is used.
@@ -166,7 +166,7 @@ Carles: Andrés, I think that we should to get rid of this subsection. In Sectio
 [Add graps for sillhouette as examples]
 
 
-## 3.7 Summary of Cluster Analysis
+## 3.7. Summary of Cluster Analysis
 
 
 After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. According to the bibliography, Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. Actually, this statement come to light in the following figure.
@@ -192,7 +192,7 @@ Later on, in the last stages of this capstone project, more information has been
 # 4. After clustering Visualization
 Once the clustering is done, it's interesting to visualize differences between ADHD and healthy labeled subjects using several indicators that are explained bellow, knowing that medical diagnosis of the different subjects is totally unknown this visualization will help to evaluate if the clustering results are consistent with what it has been mentioned in the previous literature. In this section, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
 
-## 4.1 Difference per electrode and band
+## 4.1. Difference per electrode and band
 An interesting fact that can be visualized is which differences between features values for healthy and ADHD patients are more significant. For this aim two indices have been plot. The first one will show the absolute normalized power differences between both subsets and gives a first and easy clue to decide which bands and electrode lead to a greater disparity. The second one shows such variability in detail plotting the relative percentage differences.
 ### 4.1.2 The absolute normalized differences 
 The folowing figures shows the mean absolute difference between values of each patient's set, thus the size of each band depends on the value of such index - the greater the value is the bigger the feature point would be plot.
@@ -205,7 +205,7 @@ In the other hand, _Gamma_ is the band with bigger differences and _Theta_ doesn
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" align="middle"/>
 
-### 4.1.2 The relative percentage differences
+### 4.1.2. The relative percentage differences
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure10_MeanBandDifferencePercentage.png"/>
@@ -220,7 +220,7 @@ For summary of all previous figures showing the relative percentage difference w
 
 For detailed procedure look at the notebook [Visualization Pre and Post clustering](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationPre%26Post.ipynb)
 
-## 4.2 Graph Pearson Correlations
+## 4.2. Graph Pearson Correlations
 
 The behavior of the correlations between ADHD and no-ADHD patients has been studied separetely first, and then contrasted in an atttempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the combinations between electrodes and bands and the edges are colored according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set. 
 
@@ -233,7 +233,7 @@ Next figures represent this index for all possible correlations in the left and 
 #### Experiment C
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
 
-### 4.2.1 Connectivity absolute differences
+### 4.2.1. Connectivity absolute differences
 Another index that can determine how different are correlation patterns and where are the differences between each case is the connectivity of the previous correlation graph. Each node of the graph has a connectivity index associated that measures how "_important_" is that node in terms of the correlation level that has with the other nodes: the greater the Pearson correlation in absolute terms between a node and the others the greater their connectivity is. Like when computing differences in the features values (section 4.1), the absolute differences are first computed for a general idea where to look for, and then differences are plot for each electrode or case.
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/connectivityDiff_All.png" alt="Drawing" />
 
@@ -242,7 +242,7 @@ So far, as seen in previous figures, depending on the experiment and subject ban
 All the details of section 4 can be found in the following notebooks:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a>
 
-# 5.Supervised learning:
+# 5. Supervised learning:
 After performing several no supervised methods as to gather knowledge of the posible representation of our cluster of data belonging to ADHD and healthy patients. We carried out the training of a supervised learning algorithm with two motivations in mind.  The first motivation was to provide a predictive model of ADHD patients that could possibly be tested as a case study.  The second, to shed light to the finding of the most relevant features for detecting Biomarkers of the ADHD disease and to support the findings in the correlations of our data analysis. Although, our supervised learning don't have well known target labels and it takes into account the output labels from our unsupervised methods.  It brings out an approach to identify most relevant features as well as a methodology to score the value of our unsupervised clustering within the context of our ADHD study. 
 
 ## Random Forest
