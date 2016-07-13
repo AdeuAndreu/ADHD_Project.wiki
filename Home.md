@@ -233,6 +233,11 @@ Next figures represent this index for all possible correlations in the left and 
 #### Experiment C
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
 
+### 4.2.1 Connectivity absolute differences
+An interesting index that can determine how different correlation patters and where are the differences between each case is the connectivity of the previous correlation graph. Each node of the graph has a connectivity index associated that measures how _important_ is that node in terms of the correlation level that has with the other nodes: the greater the Pearson correlation in absolute terms between a node and the others the greater their connectivity is. Like when computing differences in the features values (section 4.1), the absolute differences are first computed for a general idea where to look for, and then differences are plot for each electrode or case.
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/connectivityDiff_All.png" alt="Drawing" />
+
+
 # 5.Supervised learning:
 After performing several no supervised methods as to gather knowledge of the posible representation of our cluster of data belonging to ADHD and healthy patients. We carried out the training of a supervised learning algorithm with two motivations in mind.  The first motivation was to provide a predictive model of ADHD patients that could possibly be tested as a case study.  The second, to shed light to the finding of the most relevant features for detecting Biomarkers of the ADHD disease and to support the findings in the correlations of our data analysis. Although, our supervised learning don't have well known target labels and it takes into account the output labels from our unsupervised methods.  It brings out an approach to identify most relevant features as well as a methodology to score the value of our unsupervised clustering within the context of our ADHD study. 
 
