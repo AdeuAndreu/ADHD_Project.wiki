@@ -112,7 +112,7 @@ Another good reason why SOMS are commonly used in unsupervised clustering proble
 
 SOM are well known to perform clustering task very accurate providing the capability of carrying out a good clustering for convex data, in contrast to classical methods such as: Kmeans and GMM.  Although, SOM are capable of providing good clustering representations, this representations provide high accuracy only with enough number of neurons for mapping the data. As a consequence, the computations of the SOM can be very expensive when compared with other clustering methods. 
 
-Four our unsupervised learning, we did not had a huge data set that could have given us a computational draw back. For this reason we could train SOM with a faire among of neurons that provided a good cluster performance similar to the one achieved with the Hierarchical clustering. 
+Four our unsupervised learning, we did not hava a huge data set that could have given us a computational draw back. For this reason we could train SOM with a faire among of neurons that provided a good cluster performance similar to the one achieved with the Hierarchical clustering. 
 
 
 #### Example of SOM Mapping for different number of clusters
@@ -153,22 +153,10 @@ All the details of this procedure can be found in the following notebook:
 
 More references to this method can be found in <a href="https://books.google.es/books?id=lB7OBQAAQBAJ&pg=PA116&lpg=PA116&dq=gmm+y+fuzzy+kmeans&source=bl&ots=e87GLSECCY&sig=h_MwREROBQ3iTX21lyJxt496qaI&hl=es&sa=X&ved=0ahUKEwibi6qyo-vNAhXKtxQKHaRxBp8Q6AEIMDAC#v=onepage&q=gmm%20y%20fuzzy%20kmeans&f=false"> the book data mining for medical imaging </a>
 
+## 3.6. Summary of Cluster Analysis
 
 
-## 3.6. Data representation.
-[]
-
-Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this and talk about the Silhouette whenever is used.
-
-[Explain sillhouette]
-
-[Add graps for sillhouette as examples]
-
-
-## 3.7. Summary of Cluster Analysis
-
-
-After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. According to the bibliography, Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. Actually, this statement come to light in the following figure.
+After this not-so-short excursion through some clustering methods, the main conclusion is that clustering is subjective because the classification strongly depends on the technique. For example, K-means and GMM methods are by far the fastest ones, while intrinsically tend to look for clusters of similar size, which is an important assumption here. According to the bibliography, Spectral Clustering works well for samples of medium size and a small number of clusters, which is quite appropriate for our dataset, but as occurs with K-means and GMM looks for clusters of even size. Actually, this statement comes to light in the following figure.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/somALLpatientsClustering.png" alt="Drawing" width="200" height="200" />
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmALLpatientsClustering.png" alt="Drawing" width="200" height="200" /> 
@@ -182,11 +170,11 @@ After this not-so-short excursion through some clustering methods, the main conc
 
 For each clustering, this figure exhibits the sum of labels 0 and 1 for the different experiments. In other words, a simple way to observe the ratios between children diagnosed with ADHD and without it. In another direction, it is clear that the hierarchy-based clustering, as well as the SOM, do not have such constraints and classify the data in clusters of difference size.
 
-After this discussion, the reader might think that we are back to square one and ask, "Sorry Mr. Data-Geek, but which one is the best?". If we do not know anything about the data, the answer is as naive as obvious: "All of them, of course". Perhaps the reader does not like it, but there is no such thing as a perfect argument to decide the cluster. However, something has to be done in order to provide labels to the Supervised Learning. Therefore, the class of each sample (0 or 1) is decided according to what is voted by the majority of methods. To put it simply, let us assume that the Hierarchical, Spectral and K-means vote for 1, whereas the GMM and SOM bet at 0, then it is settled by the majority, and is 1. 
+After this discussion, the reader might think that we are back to square one and ask, "Sorry Mr. Data-Geek, but which one is the best?". If we do not know anything about the data, the answer is as naive as obvious: "All of them, of course". Perhaps the reader does not like it, but there is no such thing as a perfect argument to decide the cluster. However, something has to be done in order to provide labels to the Supervised Learning. Therefore, the class of each sample (0 or 1) is decided according to what is voted by the majority of methods. To put it simple, let us assume that the Hierarchical, Spectral and K-means vote for 1, whereas the GMM and SOM bet at 0, then it is settled by the majority, and is 1. 
 
 This approach mimic the ensemble learning method, which is well known in machine learning as a good generalisation of the classification task.  In unsupervised ensemble learning, one obtains predictions from multiple sources or classifiers, yet without knowing the reliability and expertise of each source, and with no labeled data to assess it. The task is to combine these possibly conflicting predictions as to obtain a good generalisation of the clustering problem.  More robust and sophisticated ensemble learning classifiers take into account probabilistic weight of each classifier as to approximate more accurate classifications. 
 
-Later on, in the last stages of this capstone project, more information has been given to the authors. Apparently, the ratio of children without ADHD is larger than the other group, between two or three times. Consequently, the SOM and the hierarchical clustering might be the perfect choice. In the end, the hierarchical clustering has been chosen for two reasons. On the one hand, because of its tradition in medical and biological sciences. On the other hand, it allows to observe at first glance the similarity between patients and how they are being grouped sequentially. Summing up, the results from the hierarchical clustering are used for the Visualizations (Section 5) and the decision of the majority voting for the labels in the Supervised Learning (Section 6).
+Later on, in the last stages of this capstone project, more information has been given to the authors. Apparently, the ratio of children without ADHD is larger than the other group, between two or three times. Consequently, the SOM and the hierarchical clustering might be the perfect choice. In the end, the hierarchical clustering has been chosen for two reasons. On the one hand, because of its tradition in medical and biological sciences. On the other hand, it allows to observe at first glance the similarity between patients and how they are being grouped sequentially. Summing up, the results from the hierarchical clustering are used for the Visualizations (Section 4) and the decision of the majority voting for the labels in the Supervised Learning (Section 5).
 
 # 4. After clustering Visualization
 Once the clustering is done, it's interesting to visualize differences between ADHD and healthy labeled subjects using several indicators that are explained bellow, knowing that medical diagnosis of the different subjects is totally unknown this visualization will help to evaluate if the clustering results are consistent with what it has been mentioned in the previous literature. In this section, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
@@ -194,7 +182,7 @@ Once the clustering is done, it's interesting to visualize differences between A
 ## 4.1. Difference per electrode and band
 An interesting fact that can be visualized is which differences between features values for healthy and ADHD patients are more significant. For this aim two indices have been plot. The first one will show the absolute normalized power differences between both subsets and gives a first and easy clue to decide which bands and electrode lead to a greater disparity. The second one shows such variability in detail plotting the relative percentage differences.
 ### 4.1.2 The absolute normalized differences 
-The folowing figures shows the mean absolute difference between values of each patient's set, thus the size of each band depends on the value of such index - the greater the value is the bigger the feature point would be plot.
+The following figures shows the mean absolute difference between values of each patient's set, thus the size of each band depends on the value of such index - the greater the value is the bigger the feature point would be plot.
 
 For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma_ and _Beta Global_ for electrodes every electrode. Even more for the experiment B, _Theta_ does not show significant differences between the two clusters. 
 
@@ -221,7 +209,7 @@ For detailed procedure look at the notebook [Visualization Pre and Post clusteri
 
 ## 4.2. Graph Pearson Correlations
 
-The behavior of the correlations between ADHD and no-ADHD patients has been studied separetely first, and then contrasted in an atttempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the combinations between electrodes and bands and the edges are colored according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set. 
+The behavior of the correlations between ADHD and no-ADHD patients has been studied separately first, and then contrasted in an attempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the combinations between electrodes and bands and the edges are coloured according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set. 
 
 Next figures represent this index for all possible correlations in the left and just the ones greater than 0.8 (absolute value) in the right so patters can be found easily. For all three experiments it's pretty clear that patients and control subjects have different correlation patterns
 
