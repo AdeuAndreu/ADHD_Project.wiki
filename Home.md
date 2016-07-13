@@ -203,7 +203,7 @@ For experiments A and B the greatest differences can be seen in bands _Theta2+Al
 
 In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
 
-<p><img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing"  height="400" width="420"/></p>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing"  height="400" width="420" align="middle"/>
 
 ### 4.1.2 The relative percentage differences
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
