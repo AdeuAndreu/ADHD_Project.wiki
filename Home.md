@@ -199,13 +199,12 @@ The folowing figures shows the mean absolute difference between values of each p
 
 For experiments A and B the greatest differences can be seen in bands _Theta2+Alpha1_, _Gamma_ and _Beta Global_ for electrodes every electrode. Even more for the experiment B, _Theta_ does not show significant differences between the two clusters. 
 
---TODO PLOT
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expA.png" alt="Drawing" />
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expB.png" alt="Drawing" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffAyB.png" alt="Drawing" />
 
 In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
---TODO PLOT
+
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" />
+
 ### 4.1.2 The relative percentage differences
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
 
