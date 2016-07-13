@@ -205,7 +205,7 @@ Accordingly, the same analysis done for the power ratio show an increase for mos
 For summary of all previous figures showing the relative percentage difference we have created a summary figure that just shows in a simpler way the same results.
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
 
-For detailed procedure look at the notebook [Visualization Pre and Post clustering](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationPre%26Post.ipynb)
+For detailed procedure look at the notebook [Visualization Pre and Post clustering](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationPre%26Post.ipynb) 
 
 ## 4.2. Graph Pearson Correlations
 
@@ -224,12 +224,12 @@ Next figures represent this index for all possible correlations in the left and 
 Another index that can determine how different are correlation patterns and where are the differences between each case is the connectivity of the previous correlation graph. Each node of the graph has a connectivity index associated that measures how "_important_" is that node in terms of the correlation level that has with the other nodes: the greater the Pearson correlation in absolute terms between a node and the others the greater their connectivity is. Like when computing differences in the features values (section 4.1), the absolute differences are first computed for a general idea where to look for, and then differences are plot for each electrode or case.
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/connectivityDiff_All.png" alt="Drawing" />
 
-So far, as seen in previous figures, depending on the experiment and subject bands have different behaviours. For instance, while experiment A (most left picture above) shows differences mainly in C3, Fz - Gamma and F3, Cz, C4 - Alpha, experiment C still has differences in same electrodes for band alpha but in addition one can see that F3 - Theta2+Alpha1, F4 - Theta, C4 - Gamma and C4-Beta Global are the ones leading to the greatest connectivity difference between healthy and sick patients. For experiment C greatest differences are in C3, F4 - Beta Global and Fz, Cz, C3 and C4 - Gamma. Also, for experiments A and C the band Theta does not show significant differences in any electrode. As an example , in the following figure tho connectivity maps for the _Theta_ and _Beta_Global bands:
+So far, as seen in previous figures, depending on the experiment and subject bands have different behaviours. For instance, while experiment A (most left picture above) shows differences mainly in C3, Fz - Gamma and F3, Cz, C4 - Alpha, experiment C still has differences in same electrodes for band alpha but in addition one can see that F3 - Theta2+Alpha1, F4 - Theta, C4 - Gamma and C4-Beta Global are the ones leading to the greatest connectivity difference between healthy and sick patients. For experiment C greatest differences are in C3, F4 - Beta Global and Fz, Cz, C3 and C4 - Gamma. Also, for experiments A and C the band Theta does not show significant differences in any electrode. As an example , in the following figure the connectivity maps for the _Theta_ and _Beta_Global bands for the tho subset of sujects are shown:
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure14_ConectivityExpBTheta%26BethaGlobal.png" alt="Drawing" /> 
 
 All the details of section 4 can be found in the following notebooks:
-<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a>
+<a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a> and [Visualization Pre and Post clustering](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationPre%26Post.ipynb)
 
 # 5. Supervised learning
 
