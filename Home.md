@@ -156,7 +156,8 @@ More references to this method can be found in <a href="https://books.google.es/
 
 
 
-## 3.6 Metrics for evaluating clustering
+## 3.6 Data representation.
+[]
 
 Carles: Andrés, I think that we should to get rid of this subsection. In Section 4.1, I have already explained the notion of Silhouette, take advantage of this and talk about the Silhouette whenever is used.
 
@@ -182,13 +183,11 @@ After this not-so-short excursion through some clustering methods, the main conc
 
 For each clustering, this figure exhibits the sum of labels 0 and 1 for the different experiments. In other words, a simple way to observe the ratios between children diagnosed with ADHD and without it. In another direction, it is clear that the hierarchy-based clustering, as well as the SOM, do not have such constraints and classify the data in clusters of difference size.
 
-After this discussion, the reader might think that we are back to square one and ask, "Sorry Mr. Data-Geek, but which one is the best?". If we do not know anything about the data, the answer is as naive as obvious: "All of them, of course". Perhaps the reader does not like it, but there is no such thing as a perfect argument to decide the cluster. However, something has to be done in order to realize the Supervised Learning. Therefore, the class of each sample (0 or 1) is decided according to what is voted by the majority of methods. To put it simply, let us assume that the Hierarchical, Spectral and K-means vote for 1, whereas the GMM and SOM bet at 0, then it is settled by the majority, and is 1.
+After this discussion, the reader might think that we are back to square one and ask, "Sorry Mr. Data-Geek, but which one is the best?". If we do not know anything about the data, the answer is as naive as obvious: "All of them, of course". Perhaps the reader does not like it, but there is no such thing as a perfect argument to decide the cluster. However, something has to be done in order to provide labels to the Supervised Learning. Therefore, the class of each sample (0 or 1) is decided according to what is voted by the majority of methods. To put it simply, let us assume that the Hierarchical, Spectral and K-means vote for 1, whereas the GMM and SOM bet at 0, then it is settled by the majority, and is 1. 
 
-Later on, in the last stages of this capstone project, more information has been given to the authors. Apparently, the ratio of children without ADHD is larger than the other group, between two or three times. Consequently, the SOM and the hierarchical clustering might be the perfect choice. In the end, the hierarchical clustering has been chosen for two reasons. On the one hand, because of its tradition in medical and biological sciences. On the other hand, it allows to observe at first glance the similarity between patients and how they are being grouped sequentially. Summing up, the results from the hierarchical clustering are used for the Visualization (Section 5) and the decision of the majority voting for the labels in the Supervised Learning (Section 6).
+This approach mimic the ensemble learning approach, which is well known in machine learning as a good generalisation of the classification task.  In unsupervised ensemble learning, one obtains predictions from multiple sources or classifiers, yet without knowing the reliability and expertise of each source, and with no labeled data to assess it. The task is to combine these possibly conflicting predictions as to obtain a good generalisation of the clustering problem.  More robust and sophisticated ensemble learning classifiers take into account probabilistic weight of each classifier as to approximate more accurate classifications. 
 
-
-# 4. After clustering Visualization
-Once the clustering is done, it's interesting to visualize differences between sick and healthy labeled patients using several indicators that are explied bellow. In this secction, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
+Later on, in the last stages of this capstone project, more information has been given to the authors. Apparently, the ratio of children without ADHD is larger than the other group, between two or three times. Consequently, the SOM and the hierarchical clustering might be the perfect choice. In the end, the hierarchical clustering has been chosen for two reasons. On the one hand, because of its tradition in medical and biological sciences. On the other hand, it allows to observe at first glance the similarity between patients and how they are being grouped sequentially. Summing up, the results from the hierarchical clustering are used for the Visualizations (Section 5) and the decision of the majority voting for the labels in the Supervised Learning (Section 6).
 
 # 4. After clustering Visualization
 Once the clustering is done, it's interesting to visualize differences between sick and healthy labeled patients using several indicators that are explied bellow. In this secction, just for simplicity we are going  to use the labels provided by the hierarchical clustering in order to see if the results obtained for the two subgroups matched with the expected results of ADHD patients or healthy subjects.
@@ -248,6 +247,8 @@ Random Forest classification results and learning curves:
 ## Support Vector Machines
 
 ## Results supervised learning
+
+### Notebook
 
 
 ***
