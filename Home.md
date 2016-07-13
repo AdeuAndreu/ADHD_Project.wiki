@@ -249,10 +249,22 @@ A Random Forest consists of a collection or ensemble of simple tree predictors, 
 
 A Random Forest consists of an arbitrary number of simple trees, which are used to determine the final outcome.  For classification problems, the ensemble of simple trees vote for the most popular class. In the regression problem, their responses are averaged to obtain an estimate of the dependent variable. Using tree ensembles can lead to significant improvement in prediction accuracy (i.e., better ability to predict new data cases).
 
+We have performed Random Forest regression using all the available features for each subject measured during experiment B. We have used as classification label the results of the Hierarchical Clustering showed in section 3.2 above. This choice has been made based on our knowledge on the overall uneven distribution of ADHD and healthy patients. 
+
+Results for the learning curve for the supervised learning are shown in the figure below. As expected, both training and cross validation scores are quite high for this method.
+
 Random Forest classification results and learning curves:
-[PCA result image]
-[Learning curve]
-[write down the measures: acc,precison, recall, f1-score]
+[IMAGE_LearningRF]
+
+In order to evaluate the accuracy of the Random Forest learning algorithm we have calculated the k-folds cross-validation, which consists on partitioning the data sample into n_folds complementary subsets. We have analysed the variation of the accuracy, f1-score, precision and recall as a function of the number of subsets n_folds.
+
+Precision is calculated using : True Positives/(True Positives + False Positives), this measures tells how relevant is the classifier to correctly classify a random input.
+
+Recall is calculated using : True Positives/(True Positives + False Negatives), this measure tells how complete is the classifier to correctly classify a randomly selected input. Another interpretation for precision and recall is as follows. Precision is the average probability of relevant retrieval. Recall is the average probability of complete retrieval.  
+
+F1-measure is a measure that combines precision and recall is the harmonic mean of precision and recall, the traditional F-measure or balanced F-score: 2*Precision*Recall/Precision + Recall
+
+[IMAGE_KFolds_RF]
 
 ## Support Vector Machines
 SVM are supervised learning models with associated learning algorithms that analyze data used for classification and regression analysis. Given a set of training examples, each marked for belonging to one of two categories, an SVM training algorithm builds a model that assigns new examples into one category or the other, making it a non-probabilistic binary linear classifier. An SVM model is a representation of the examples as points in space, mapped so that the examples of the separate categories are divided by a clear gap that is as wide as possible. New examples are then mapped into that same space and predicted to belong to a category based on which side of the gap they fall on.
@@ -261,13 +273,17 @@ SVMs are of special interest in clustering problems becasue they  maximize the m
 
 Results supervised learning
 
-SVM classification results and learning curves:
-[PCA result image]
-[Learning curve]
+The learning curve and the k-folds cross-validation for the SVC linear method are shown below. A particular realization of the SVC algorithm shows similar F1-score as for the Random Forest method. 
+
+[Learning curve graph]
+
+
+[K-Fold cross validation graph]
+
+[Classification graph]
+
 
 ### Notebook
-
-### References
-
+ 
 
 ***
