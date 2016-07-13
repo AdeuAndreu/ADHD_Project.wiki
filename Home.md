@@ -148,7 +148,6 @@ In our case, we performed a grid search that showed the "tied" gaussian to perfo
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBBarPlot.png" alt="Drawing" width="220" height="220" /> 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/UnsupervisedLearning/gmmBBarPlot.png" alt="Drawing" width="220" height="220" />
 
-### NoteBook
 All the details of this procedure can be found in the following notebook:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/uLearning_GaussianMixtureModels.ipynb"> Gaussian Mixture Models</a>
 
