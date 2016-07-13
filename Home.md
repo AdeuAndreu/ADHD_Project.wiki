@@ -203,7 +203,7 @@ For experiments A and B the greatest differences can be seen in bands _Theta2+Al
 
 In the other hand, Gamma is the band with bigger differences and Theta doesn't show contrast between patients in experiment C.
 
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing"  height="400" width="420" align="middle"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/diffLabels_expC.png" alt="Drawing" align="middle"/>
 
 ### 4.1.2 The relative percentage differences
 In the next figure we present the relative percentage difference, increase(positive values) or decrease (negative values) percentage, of ADHD subjects with respect to healthy subjects, red or blue respectively, for all the bands and for each electrode signaled by black dot.
@@ -226,11 +226,11 @@ The behavior of the correlations between ADHD and no-ADHD patients has been stud
 
 Next figures represent this index for all possible correlations in the left and just the ones greater than 0.8 (absolute value) in the right so patters can be found easily. For all three experiments it's pretty clear that patients and control subjects have different correlation patterns
 
-Experiment A
+#### Experiment A
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpA.png" />
-Experiment B
+#### Experiment B
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpB.png"/>
-Experiment C
+#### Experiment C
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
 
 # 5.Supervised learning:
