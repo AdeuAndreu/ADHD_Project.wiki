@@ -254,6 +254,7 @@ We have performed Random Forest regression using all the available features for 
 Results for the learning curve for the supervised learning are shown in the figure below. As expected, both training and cross validation scores are quite high for this method.
 
 Random Forest classification results and learning curves:
+
 [IMAGE_LearningRF]
 
 In order to evaluate the accuracy of the Random Forest learning algorithm we have calculated the k-folds cross-validation, which consists on partitioning the data sample into n_folds complementary subsets. We have analysed the variation of the accuracy, f1-score, precision and recall as a function of the number of subsets n_folds.
