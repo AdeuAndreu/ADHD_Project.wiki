@@ -25,16 +25,19 @@ For the sake of acquiring a deeper knowledge of the provided data, it is desirab
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure3_BandPowerAllSubjects.png"/>
 
-In order to appreciate the similarities or differences between experiments, the mean power across subjects for each band and electrode are plotted. The similarity between experiment A and C is clear, but Experiment A shows a slightly higher peak for the theta band in electrodes CZ and FZ. experiment B showed a smaller power for most of the electrodes and bands. This result is of great assistance to identify each spectrogram with the three different task conditions.  Note that A and C are similar but with a higher peak in theta for experiment A. Then, it has been determined that experiment A must be the attentional task, whilst experiment B the open eyes resting state task, thus following that experiment C is the close eyes resting state task.
+In order to appreciate the similarities or differences between experiments, the mean power across subjects for each band and electrode are plotted in two different ways but with equal information. The similarity between experiment A and C is clear, but Experiment A shows a slightly higher peak for the theta band in electrodes CZ and FZ. experiment B showed a smaller power for most of the electrodes and bands. This result is of great assistance to identify each spectrogram with the three different task conditions.  Note that A and C are similar but with a higher peak in theta for experiment A. Then, it has been determined that experiment A must be the attentional task, whilst experiment B the open eyes resting state task, thus following that experiment C is the close eyes resting state task.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure5MeanBandPower2D.png"/>
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure4MeanPower.png"/>
 
 We also analyzed the temporal dependency of the mean power and power ratio (not shown) across subjects for all the bands and electrodes. No systematic temporal fluctuations between subjects were found (as you can see the standard error bar is quite small) for the three experiments, the signal was quiet stable in all the different cases.
  So for simplicity, we decided that for the next steps we were going to use the overall power and power ratio. This generalization is regularly done in EEG studies.
 
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure8_MeanPowerEphocsExpAll.png"/>
 
-
+For detailed procedure look at the notebook [Visualization Pre and Post clustering](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationPre%26Post.ipynb)
+and [Visualization Epochs](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationEpochs.ipynb)
 ## 2.2. Correlations
 For each electrode, histogramas and scatterplots have been plot to visualize correlations between bands and bandpower. Thus, some interesnting relationships can already been seen, in particular with the band power values. Even more, when comparing these plots between experiments, results are very similiar. This leads to further study whether correlations between bands stand independent of the label (healthy or sick) assigned to a subject (section 4).
 
@@ -214,6 +217,7 @@ Accordingly, the same analysis done for the power ratio show an increase for mos
 For summary of all previous figures showing the relative percentage difference we have created a summary figure that just shows in a simpler way the same results.
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/visualization/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
 
+For detailed procedure look at the notebook [Visualization Pre and Post clustering](https://github.com/AdeuAndreu/ADHD_Project/blob/master/VisualizationPre%26Post.ipynb)
 
 ## 4.2 Graph Pearson Correlations
 
