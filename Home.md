@@ -220,12 +220,17 @@ For summary of all previous figures showing the relative percentage difference w
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualizacion/Figure12_MeanBandDifferencePercentageAllExp2D.png"/>
 
 
-## 4.2 Graph Correlations
+## 4.2 Graph Pearson Correlations
 
-The behavior of the correlations between ADHD and no-ADHD patients has been studied separetely first, and then contrasted in an atttempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the possible combinations between electrodes and bands and the edges are colored according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set.
+The behavior of the correlations between ADHD and no-ADHD patients has been studied separetely first, and then contrasted in an atttempt to observe relevant differences. With this aim in mind, graph plots have been used. The nodes of these graphs are all the combinations between electrodes and bands and the edges are colored according to their Pearson correlation coefficient. In addition, in order to perform a proper comparison between both labelled patients, a third graph for each experiment is plotted using the absolute difference between correlations for each set. 
 
+Next figures represent this index for all possible correlations in the left and just the ones greater than 0.8 (absolute value) in the right so patters can be found easily. For all three experiments it's pretty clear that patients and control subjects have different correlation patterns
+
+Experiment A
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpA.png" />
+Experiment B
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpB.png"/>
+Experiment C
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/graphs/graphExpC.png" alt="Drawing" />
 
 # 5.Supervised learning:
