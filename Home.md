@@ -254,13 +254,20 @@ Random Forest classification results and learning curves:
 [Learning curve]
 [write down the measures: acc,precison, recall, f1-score]
 
-## Logistic regresion 
-
 ## Support Vector Machines
+SVM are supervised learning models with associated learning algorithms that analyze data used for classification and regression analysis. Given a set of training examples, each marked for belonging to one of two categories, an SVM training algorithm builds a model that assigns new examples into one category or the other, making it a non-probabilistic binary linear classifier. An SVM model is a representation of the examples as points in space, mapped so that the examples of the separate categories are divided by a clear gap that is as wide as possible. New examples are then mapped into that same space and predicted to belong to a category based on which side of the gap they fall on.
+
+SVMs are of special interest in clustering problems becasue they  maximize the marginaround the separating hyperplane.  This means that in contrast to other supervised methods, SVMs find the linear function or hyper plane that best separate the training data. In fact, the decision function of the SVMs is fully specified by a subset of training samples, the support vectors.
 
 ## Results supervised learning
 
+SVM classification results and learning curves:
+[PCA result image]
+[Learning curve]
+
 ### Notebook
+
+### References
 
 
 ***
