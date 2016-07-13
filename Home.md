@@ -259,7 +259,7 @@ SVM are supervised learning models with associated learning algorithms that anal
 
 SVMs are of special interest in clustering problems becasue they  maximize the marginaround the separating hyperplane.  This means that in contrast to other supervised methods, SVMs find the linear function or hyper plane that best separate the training data. In fact, the decision function of the SVMs is fully specified by a subset of training samples, the support vectors.
 
-## Results supervised learning
+Results supervised learning
 
 SVM classification results and learning curves:
 [PCA result image]
