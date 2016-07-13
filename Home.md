@@ -224,7 +224,7 @@ Next figures represent this index for all possible correlations in the left and 
 Another index that can determine how different are correlation patterns and where are the differences between each case is the connectivity of the previous correlation graph. Each node of the graph has a connectivity index associated that measures how "_important_" is that node in terms of the correlation level that has with the other nodes: the greater the Pearson correlation in absolute terms between a node and the others the greater their connectivity is. Like when computing differences in the features values (section 4.1), the absolute differences are first computed for a general idea where to look for, and then differences are plot for each electrode or case.
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/brain/connectivityDiff_All.png" alt="Drawing" />
 
-So far, as seen in previous figures, depending on the experiment and subject bands have different behaviours. For instance, while experiment A (most left picture above) shows differences mainly in C3, Fz - Gamma and F3, Cz, C4 - Alpha, experiment C still has differences in same electrodes for band alpha but in addition one can see that F3 - Theta2+Alpha1, F4 - Theta, C4 - Gamma and C4-Beta Global are the ones leading to the greatest connectivity difference between healthy and sick patients. For experiment C greatest differences are in C3, F4 - Beta Global and Fz, Cz, C3 amd C4 - Gamma. Also, for experiments A and C the band Theat does not show significant differences in any electrode.
+So far, as seen in previous figures, depending on the experiment and subject bands have different behaviours. For instance, while experiment A (most left picture above) shows differences mainly in C3, Fz - Gamma and F3, Cz, C4 - Alpha, experiment C still has differences in same electrodes for band alpha but in addition one can see that F3 - Theta2+Alpha1, F4 - Theta, C4 - Gamma and C4-Beta Global are the ones leading to the greatest connectivity difference between healthy and sick patients. For experiment C greatest differences are in C3, F4 - Beta Global and Fz, Cz, C3 and C4 - Gamma. Also, for experiments A and C the band Theta does not show significant differences in any electrode.
 
 All the details of section 4 can be found in the following notebooks:
 <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/Visualization_clusters.ipynb">Visualization after clustering Notebook I (head plots and graphs)</a>
@@ -257,23 +257,18 @@ The following figure shows one particular realization of the Random Forest super
 <img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/RandomForest-ExpB.png">
 
 
-## Support Vector Machines
+## 5.2 Support Vector Machines
 SVM are supervised learning models with associated learning algorithms that analyze data used for classification and regression analysis. Given a set of training examples, each marked for belonging to one of two categories, an SVM training algorithm builds a model that assigns new examples into one category or the other, making it a non-probabilistic binary linear classifier. An SVM model is a representation of the examples as points in space, mapped so that the examples of the separate categories are divided by a clear gap that is as wide as possible. New examples are then mapped into that same space and predicted to belong to a category based on which side of the gap they fall on.
 
 SVMs are of special interest in clustering problems because they maximize the margin around the separating hyperplane.  This means that in contrast to other supervised methods, SVMs find the linear function or hyper plane that best separate the training data. In fact, the decision function of the SVMs is fully specified by a subset of training samples, the support vectors.
 
-Results supervised learning
-
 The learning curve and the k-folds cross-validation for the SVC linear method are shown below. A particular realization of the SVC algorithm shows similar F1-score as for the Random Forest method. 
 
-[Learning curve graph]
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20SVC%20Linear-Exp%20B.png" alt="Drawing" width="200"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-SVMlinearExpB.png" alt="Drawing" width="200"/>
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/SVCLinear-ExpB.png" alt="Drawing" width="200"/>
 
 
-[K-Fold cross validation graph]
-
-[Classification graph]
-
-[Put inside a link]
-The procedure for our unsupervised learning can be found in the following Notebook 
+The procedure for our supervised learning can be found in the following Notebook <a href="https://github.com/AdeuAndreu/ADHD_Project/blob/master/SupervisedLearning/Supervised_Learning_AD_plots-V3.ipynb">Supervised_Learning_AD_plots-V3</a>
 
 ***
