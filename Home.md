@@ -241,13 +241,10 @@ A Random Forest consists of an arbitrary number of simple trees, which are used 
 We have performed Random Forest regression using all the available features for each subject measured during experiment B. We have used as classification label the results of the Hierarchical Clustering showed in section 3.2 above. This choice has been made based on our knowledge on the overall uneven distribution of ADHD and healthy patients. 
 
 Results for the learning curve for the supervised learning are shown in the figure below. As expected, both training and cross validation scores are quite high for this method.
-
-Random Forest classification results and learning curves:
-
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20Random%20Forest-ExpB.png" alt="Drawing" width="200" height="200" />
-<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-RandomForestExpB.png" width="200" height="200" />
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/Learning%20curve%20Random%20Forest-ExpB.png">
 
 In order to evaluate the accuracy of the Random Forest learning algorithm we have calculated the k-folds cross-validation, which consists on partitioning the data sample into n_folds complementary subsets. We have analysed the variation of the accuracy, f1-score, precision and recall as a function of the number of subsets n_folds.
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/kfolds-RandomForestExpB.png">
 
 Precision is calculated using : True Positives/(True Positives + False Positives), this measure reflects how relevant is the classifier to correctly classify a random input.
 
@@ -255,7 +252,10 @@ Recall is calculated using : True Positives/(True Positives + False Negatives), 
 
 F1-measure is a measure that combines precision and recall is the harmonic mean of precision and recall, the traditional F-measure or balanced F-score: 2*Precision*Recall/Precision + Recall.  The F1-measure is of interest because it provides a metric that weights the precision and the recall of the classifier and so it provides an overall relevant score for relevance and completeness.
 
-[IMAGE_KFolds_RF]
+The following figure shows one particular realization of the Random Forest supervised learning algortihm. On the right-hand panel we show the main PCA projections of the subject data classified as ADHD and non-ADHD with the hierarchical clustering results.  Darker and thinner dots represent training and test subjects of the learning algorithm respectively. Left hand panel shows results of the supervised learning algorithm on the test subjects. Black crosses represent subjects with erroneous predictions. 
+
+<img src="https://github.com/AdeuAndreu/ADHD_Project/blob/master/images/supervisedlearning/B-experiment-HIE/RandomForest-ExpB.png">
+
 
 ## Support Vector Machines
 SVM are supervised learning models with associated learning algorithms that analyze data used for classification and regression analysis. Given a set of training examples, each marked for belonging to one of two categories, an SVM training algorithm builds a model that assigns new examples into one category or the other, making it a non-probabilistic binary linear classifier. An SVM model is a representation of the examples as points in space, mapped so that the examples of the separate categories are divided by a clear gap that is as wide as possible. New examples are then mapped into that same space and predicted to belong to a category based on which side of the gap they fall on.
